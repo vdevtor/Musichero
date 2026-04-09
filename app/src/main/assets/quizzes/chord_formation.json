@@ -1,0 +1,1164 @@
+{
+    "topic":  {
+                  "id":  "chord-formation",
+                  "title":  "Formacao de acordes",
+                  "description":  "Empilhamento de tercas e construcao de acordes."
+              },
+    "questions":  [
+                      {
+                          "id":  "chord_formation_001",
+                          "prompt":  "Quais notas formam o acorde de Do maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Mi, Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Mi bemol, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Re, Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Fa, Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Do maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "chord_formation_002",
+                          "prompt":  "Quais notas formam o acorde de Do menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Mi bemol, Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Mi, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Mi bemol, Sol bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Re, Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Do menor usa terca menor sobre a mesma fundamental."
+                      },
+                      {
+                          "id":  "chord_formation_003",
+                          "prompt":  "Quais notas formam o acorde diminuto de Do?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Mi bemol, Sol bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Mi bemol, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Mi, Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Fa, Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde diminuto de Do possui terca menor e quinta diminuta."
+                      },
+                      {
+                          "id":  "chord_formation_004",
+                          "prompt":  "Quais notas formam o acorde sus2 de Do?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Re, Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Fa, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Mi, Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Mi bemol, Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus2, a terca e substituida pela segunda."
+                      },
+                      {
+                          "id":  "chord_formation_005",
+                          "prompt":  "Quais notas formam o acorde sus4 de Do?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Fa, Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Re, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Mi, Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Mi bemol, Sol bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus4, a terca e substituida pela quarta justa."
+                      },
+                      {
+                          "id":  "chord_formation_006",
+                          "prompt":  "Quais notas formam o acorde de Re maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Fa sustenido, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Fa, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Mi, La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Sol, La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Re maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "chord_formation_007",
+                          "prompt":  "Quais notas formam o acorde de Re menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Fa, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Fa sustenido, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Fa, La bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Mi, La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Re menor usa terca menor sobre a mesma fundamental."
+                      },
+                      {
+                          "id":  "chord_formation_008",
+                          "prompt":  "Quais notas formam o acorde diminuto de Re?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Fa, La bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Fa, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Fa sustenido, La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Sol, La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde diminuto de Re possui terca menor e quinta diminuta."
+                      },
+                      {
+                          "id":  "chord_formation_009",
+                          "prompt":  "Quais notas formam o acorde sus2 de Re?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Mi, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Sol, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Fa sustenido, La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Fa, La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus2, a terca e substituida pela segunda."
+                      },
+                      {
+                          "id":  "chord_formation_010",
+                          "prompt":  "Quais notas formam o acorde sus4 de Re?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Sol, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Mi, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Fa sustenido, La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Fa, La bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus4, a terca e substituida pela quarta justa."
+                      },
+                      {
+                          "id":  "chord_formation_011",
+                          "prompt":  "Quais notas formam o acorde de Mi maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, Sol sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, Sol, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, Fa sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, La, Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Mi maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "chord_formation_012",
+                          "prompt":  "Quais notas formam o acorde de Mi menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, Sol, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, Sol sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, Sol, Si bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, Fa sustenido, Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Mi menor usa terca menor sobre a mesma fundamental."
+                      },
+                      {
+                          "id":  "chord_formation_013",
+                          "prompt":  "Quais notas formam o acorde diminuto de Mi?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, Sol, Si bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, Sol, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, Sol sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, La, Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde diminuto de Mi possui terca menor e quinta diminuta."
+                      },
+                      {
+                          "id":  "chord_formation_014",
+                          "prompt":  "Quais notas formam o acorde sus2 de Mi?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, Fa sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, La, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, Sol sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, Sol, Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus2, a terca e substituida pela segunda."
+                      },
+                      {
+                          "id":  "chord_formation_015",
+                          "prompt":  "Quais notas formam o acorde sus4 de Mi?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, La, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, Fa sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, Sol sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, Sol, Si bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus4, a terca e substituida pela quarta justa."
+                      },
+                      {
+                          "id":  "chord_formation_016",
+                          "prompt":  "Quais notas formam o acorde de Fa maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, La, Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, La bemol, Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, Sol, Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, Si bemol, Do"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Fa maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "chord_formation_017",
+                          "prompt":  "Quais notas formam o acorde de Fa menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, La bemol, Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, La, Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, La bemol, Do bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, Sol, Do"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Fa menor usa terca menor sobre a mesma fundamental."
+                      },
+                      {
+                          "id":  "chord_formation_018",
+                          "prompt":  "Quais notas formam o acorde diminuto de Fa?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, La bemol, Do bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, La bemol, Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, La, Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, Si bemol, Do"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde diminuto de Fa possui terca menor e quinta diminuta."
+                      },
+                      {
+                          "id":  "chord_formation_019",
+                          "prompt":  "Quais notas formam o acorde sus2 de Fa?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, Sol, Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, Si bemol, Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, La, Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, La bemol, Do"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus2, a terca e substituida pela segunda."
+                      },
+                      {
+                          "id":  "chord_formation_020",
+                          "prompt":  "Quais notas formam o acorde sus4 de Fa?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, Si bemol, Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, Sol, Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, La, Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, La bemol, Do bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus4, a terca e substituida pela quarta justa."
+                      },
+                      {
+                          "id":  "chord_formation_021",
+                          "prompt":  "Quais notas formam o acorde de Sol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, Si, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, Si bemol, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, La, Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, Do, Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Sol maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "chord_formation_022",
+                          "prompt":  "Quais notas formam o acorde de Sol menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, Si bemol, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, Si, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, Si bemol, Re bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, La, Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Sol menor usa terca menor sobre a mesma fundamental."
+                      },
+                      {
+                          "id":  "chord_formation_023",
+                          "prompt":  "Quais notas formam o acorde diminuto de Sol?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, Si bemol, Re bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, Si bemol, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, Si, Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, Do, Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde diminuto de Sol possui terca menor e quinta diminuta."
+                      },
+                      {
+                          "id":  "chord_formation_024",
+                          "prompt":  "Quais notas formam o acorde sus2 de Sol?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, La, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, Do, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, Si, Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, Si bemol, Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus2, a terca e substituida pela segunda."
+                      },
+                      {
+                          "id":  "chord_formation_025",
+                          "prompt":  "Quais notas formam o acorde sus4 de Sol?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, Do, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, La, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, Si, Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, Si bemol, Re bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus4, a terca e substituida pela quarta justa."
+                      },
+                      {
+                          "id":  "chord_formation_026",
+                          "prompt":  "Quais notas formam o acorde de La maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Do sustenido, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Do, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Si, Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Re, Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de La maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "chord_formation_027",
+                          "prompt":  "Quais notas formam o acorde de La menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Do, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Do sustenido, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Do, Mi bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Si, Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de La menor usa terca menor sobre a mesma fundamental."
+                      },
+                      {
+                          "id":  "chord_formation_028",
+                          "prompt":  "Quais notas formam o acorde diminuto de La?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Do, Mi bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Do, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Do sustenido, Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Re, Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde diminuto de La possui terca menor e quinta diminuta."
+                      },
+                      {
+                          "id":  "chord_formation_029",
+                          "prompt":  "Quais notas formam o acorde sus2 de La?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Si, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Re, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Do sustenido, Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Do, Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus2, a terca e substituida pela segunda."
+                      },
+                      {
+                          "id":  "chord_formation_030",
+                          "prompt":  "Quais notas formam o acorde sus4 de La?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Re, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Si, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Do sustenido, Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Do, Mi bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus4, a terca e substituida pela quarta justa."
+                      },
+                      {
+                          "id":  "chord_formation_031",
+                          "prompt":  "Quais notas formam o acorde de Si maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Re sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Re, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Do sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Mi, Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Si maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "chord_formation_032",
+                          "prompt":  "Quais notas formam o acorde de Si menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Re, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Re sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Re, Fa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Do sustenido, Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde de Si menor usa terca menor sobre a mesma fundamental."
+                      },
+                      {
+                          "id":  "chord_formation_033",
+                          "prompt":  "Quais notas formam o acorde diminuto de Si?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Triade",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Re, Fa"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Re, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Re sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Mi, Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde diminuto de Si possui terca menor e quinta diminuta."
+                      },
+                      {
+                          "id":  "chord_formation_034",
+                          "prompt":  "Quais notas formam o acorde sus2 de Si?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Do sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Re sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Re, Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus2, a terca e substituida pela segunda."
+                      },
+                      {
+                          "id":  "chord_formation_035",
+                          "prompt":  "Quais notas formam o acorde sus4 de Si?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Suspenso",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Do sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Re sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Re, Fa"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "No acorde sus4, a terca e substituida pela quarta justa."
+                      }
+                  ]
+}

@@ -1,0 +1,1164 @@
+{
+    "topic":  {
+                  "id":  "major-minor-chords",
+                  "title":  "Acordes maiores e menores",
+                  "description":  "Diferenca estrutural entre triades maiores e menores."
+              },
+    "questions":  [
+                      {
+                          "id":  "major_minor_chords_001",
+                          "prompt":  "Quais notas formam o acorde de Do maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Mi, Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Mi bemol, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Mi bemol, Sol bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Re, Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Do maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_002",
+                          "prompt":  "Quais notas formam o acorde de Do menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Mi bemol, Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Mi, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Fa, Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Mi bemol, Sol bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Do menor e formado por fundamental, terca menor e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_003",
+                          "prompt":  "Ao transformar Do maior em Do menor, qual nota precisa ser rebaixada?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Para sair do acorde maior e chegar ao menor, rebaixamos a terca maior em um semitom."
+                      },
+                      {
+                          "id":  "major_minor_chords_004",
+                          "prompt":  "O conjunto Do, Mi, Sol forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A presenca de terca maior e quinta justa caracteriza um acorde maior."
+                      },
+                      {
+                          "id":  "major_minor_chords_005",
+                          "prompt":  "O conjunto Do, Mi bemol, Sol forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "A presenca de terca menor e quinta justa caracteriza um acorde menor."
+                      },
+                      {
+                          "id":  "major_minor_chords_006",
+                          "prompt":  "Quais notas formam o acorde de Re maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Fa sustenido, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Fa, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Fa, La bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Mi, La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Re maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_007",
+                          "prompt":  "Quais notas formam o acorde de Re menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Fa, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Fa sustenido, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Sol, La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Fa, La bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Re menor e formado por fundamental, terca menor e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_008",
+                          "prompt":  "Ao transformar Re maior em Re menor, qual nota precisa ser rebaixada?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Para sair do acorde maior e chegar ao menor, rebaixamos a terca maior em um semitom."
+                      },
+                      {
+                          "id":  "major_minor_chords_009",
+                          "prompt":  "O conjunto Re, Fa sustenido, La forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A presenca de terca maior e quinta justa caracteriza um acorde maior."
+                      },
+                      {
+                          "id":  "major_minor_chords_010",
+                          "prompt":  "O conjunto Re, Fa, La forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "A presenca de terca menor e quinta justa caracteriza um acorde menor."
+                      },
+                      {
+                          "id":  "major_minor_chords_011",
+                          "prompt":  "Quais notas formam o acorde de Mi maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, Sol sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, Sol, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, Sol, Si bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, Fa sustenido, Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Mi maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_012",
+                          "prompt":  "Quais notas formam o acorde de Mi menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, Sol, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, Sol sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, La, Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, Sol, Si bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Mi menor e formado por fundamental, terca menor e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_013",
+                          "prompt":  "Ao transformar Mi maior em Mi menor, qual nota precisa ser rebaixada?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Para sair do acorde maior e chegar ao menor, rebaixamos a terca maior em um semitom."
+                      },
+                      {
+                          "id":  "major_minor_chords_014",
+                          "prompt":  "O conjunto Mi, Sol sustenido, Si forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A presenca de terca maior e quinta justa caracteriza um acorde maior."
+                      },
+                      {
+                          "id":  "major_minor_chords_015",
+                          "prompt":  "O conjunto Mi, Sol, Si forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "A presenca de terca menor e quinta justa caracteriza um acorde menor."
+                      },
+                      {
+                          "id":  "major_minor_chords_016",
+                          "prompt":  "Quais notas formam o acorde de Fa maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, La, Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, La bemol, Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, La bemol, Do bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, Sol, Do"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Fa maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_017",
+                          "prompt":  "Quais notas formam o acorde de Fa menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, La bemol, Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, La, Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, Si bemol, Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, La bemol, Do bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Fa menor e formado por fundamental, terca menor e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_018",
+                          "prompt":  "Ao transformar Fa maior em Fa menor, qual nota precisa ser rebaixada?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Para sair do acorde maior e chegar ao menor, rebaixamos a terca maior em um semitom."
+                      },
+                      {
+                          "id":  "major_minor_chords_019",
+                          "prompt":  "O conjunto Fa, La, Do forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A presenca de terca maior e quinta justa caracteriza um acorde maior."
+                      },
+                      {
+                          "id":  "major_minor_chords_020",
+                          "prompt":  "O conjunto Fa, La bemol, Do forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "A presenca de terca menor e quinta justa caracteriza um acorde menor."
+                      },
+                      {
+                          "id":  "major_minor_chords_021",
+                          "prompt":  "Quais notas formam o acorde de Sol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, Si, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, Si bemol, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, Si bemol, Re bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, La, Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Sol maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_022",
+                          "prompt":  "Quais notas formam o acorde de Sol menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, Si bemol, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, Si, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, Do, Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, Si bemol, Re bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Sol menor e formado por fundamental, terca menor e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_023",
+                          "prompt":  "Ao transformar Sol maior em Sol menor, qual nota precisa ser rebaixada?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Para sair do acorde maior e chegar ao menor, rebaixamos a terca maior em um semitom."
+                      },
+                      {
+                          "id":  "major_minor_chords_024",
+                          "prompt":  "O conjunto Sol, Si, Re forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A presenca de terca maior e quinta justa caracteriza um acorde maior."
+                      },
+                      {
+                          "id":  "major_minor_chords_025",
+                          "prompt":  "O conjunto Sol, Si bemol, Re forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "A presenca de terca menor e quinta justa caracteriza um acorde menor."
+                      },
+                      {
+                          "id":  "major_minor_chords_026",
+                          "prompt":  "Quais notas formam o acorde de La maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Do sustenido, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Do, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Do, Mi bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Si, Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "La maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_027",
+                          "prompt":  "Quais notas formam o acorde de La menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Do, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Do sustenido, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Re, Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Do, Mi bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "La menor e formado por fundamental, terca menor e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_028",
+                          "prompt":  "Ao transformar La maior em La menor, qual nota precisa ser rebaixada?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Para sair do acorde maior e chegar ao menor, rebaixamos a terca maior em um semitom."
+                      },
+                      {
+                          "id":  "major_minor_chords_029",
+                          "prompt":  "O conjunto La, Do sustenido, Mi forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A presenca de terca maior e quinta justa caracteriza um acorde maior."
+                      },
+                      {
+                          "id":  "major_minor_chords_030",
+                          "prompt":  "O conjunto La, Do, Mi forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "A presenca de terca menor e quinta justa caracteriza um acorde menor."
+                      },
+                      {
+                          "id":  "major_minor_chords_031",
+                          "prompt":  "Quais notas formam o acorde de Si maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Re sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Re, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Re, Fa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Do sustenido, Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Si maior e formado por fundamental, terca maior e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_032",
+                          "prompt":  "Quais notas formam o acorde de Si menor?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Re, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Re sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Re, Fa"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Si menor e formado por fundamental, terca menor e quinta justa."
+                      },
+                      {
+                          "id":  "major_minor_chords_033",
+                          "prompt":  "Ao transformar Si maior em Si menor, qual nota precisa ser rebaixada?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Para sair do acorde maior e chegar ao menor, rebaixamos a terca maior em um semitom."
+                      },
+                      {
+                          "id":  "major_minor_chords_034",
+                          "prompt":  "O conjunto Si, Re sustenido, Fa sustenido forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A presenca de terca maior e quinta justa caracteriza um acorde maior."
+                      },
+                      {
+                          "id":  "major_minor_chords_035",
+                          "prompt":  "O conjunto Si, Re, Fa sustenido forma qual qualidade de acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Maior e menor",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Acordes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Menor"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Diminuto"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Suspenso"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "A presenca de terca menor e quinta justa caracteriza um acorde menor."
+                      }
+                  ]
+}

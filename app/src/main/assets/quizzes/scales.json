@@ -1,0 +1,1164 @@
+{
+    "topic":  {
+                  "id":  "scales",
+                  "title":  "Escalas",
+                  "description":  "Formulas intervalares e construcao de escalas."
+              },
+    "questions":  [
+                      {
+                          "id":  "scales_001",
+                          "prompt":  "Qual sequencia representa corretamente a escala de Do maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Re, Mi, Fa, Sol, La, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, La, Si, Do, Re, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Mi, Fa sustenido, Sol, La, Si, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Si, Do sustenido, Re, Mi, Fa sustenido, Sol sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A escala de Do maior e formada por Do, Re, Mi, Fa, Sol, La, Si."
+                      },
+                      {
+                          "id":  "scales_002",
+                          "prompt":  "Qual e o 3 grau da escala de Do maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Do maior, o 3 grau e Mi."
+                      },
+                      {
+                          "id":  "scales_003",
+                          "prompt":  "Qual e o 6 grau da escala de Do maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Graus"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Do maior, o 6 grau e La."
+                      },
+                      {
+                          "id":  "scales_004",
+                          "prompt":  "Qual nota NAO pertence a escala de Do maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Treino auditivo"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "D",
+                          "explanation":  "Fa sustenido nao faz parte da escala de Do maior."
+                      },
+                      {
+                          "id":  "scales_005",
+                          "prompt":  "Quais alteracoes aparecem na escala de Do maior?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Armaduras"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Nenhuma alteracao"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido e Do sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido, Do sustenido e Sol sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Ao construir Do maior, as notas alteradas sao: Nenhuma alteracao."
+                      },
+                      {
+                          "id":  "scales_006",
+                          "prompt":  "Qual sequencia representa corretamente a escala de Sol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, La, Si, Do, Re, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Re, Mi, Fa, Sol, La, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Mi, Fa sustenido, Sol, La, Si, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Si, Do sustenido, Re, Mi, Fa sustenido, Sol sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A escala de Sol maior e formada por Sol, La, Si, Do, Re, Mi, Fa sustenido."
+                      },
+                      {
+                          "id":  "scales_007",
+                          "prompt":  "Qual e o 3 grau da escala de Sol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Sol maior, o 3 grau e Si."
+                      },
+                      {
+                          "id":  "scales_008",
+                          "prompt":  "Qual e o 6 grau da escala de Sol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Graus"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Sol maior, o 6 grau e Mi."
+                      },
+                      {
+                          "id":  "scales_009",
+                          "prompt":  "Qual nota NAO pertence a escala de Sol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Treino auditivo"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "D",
+                          "explanation":  "Si bemol nao faz parte da escala de Sol maior."
+                      },
+                      {
+                          "id":  "scales_010",
+                          "prompt":  "Quais alteracoes aparecem na escala de Sol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Armaduras"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Nenhuma alteracao"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido e Do sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido, Do sustenido e Sol sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Ao construir Sol maior, as notas alteradas sao: Fa sustenido."
+                      },
+                      {
+                          "id":  "scales_011",
+                          "prompt":  "Qual sequencia representa corretamente a escala de Re maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Mi, Fa sustenido, Sol, La, Si, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Re, Mi, Fa, Sol, La, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, La, Si, Do, Re, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Si, Do sustenido, Re, Mi, Fa sustenido, Sol sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A escala de Re maior e formada por Re, Mi, Fa sustenido, Sol, La, Si, Do sustenido."
+                      },
+                      {
+                          "id":  "scales_012",
+                          "prompt":  "Qual e o 3 grau da escala de Re maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Re maior, o 3 grau e Fa sustenido."
+                      },
+                      {
+                          "id":  "scales_013",
+                          "prompt":  "Qual e o 6 grau da escala de Re maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Graus"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Re maior, o 6 grau e Si."
+                      },
+                      {
+                          "id":  "scales_014",
+                          "prompt":  "Qual nota NAO pertence a escala de Re maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Treino auditivo"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "D",
+                          "explanation":  "Si bemol nao faz parte da escala de Re maior."
+                      },
+                      {
+                          "id":  "scales_015",
+                          "prompt":  "Quais alteracoes aparecem na escala de Re maior?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Armaduras"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa sustenido e Do sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Nenhuma alteracao"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido, Do sustenido e Sol sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Ao construir Re maior, as notas alteradas sao: Fa sustenido e Do sustenido."
+                      },
+                      {
+                          "id":  "scales_016",
+                          "prompt":  "Qual sequencia representa corretamente a escala de La maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Si, Do sustenido, Re, Mi, Fa sustenido, Sol sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Re, Mi, Fa, Sol, La, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, La, Si, Do, Re, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Mi, Fa sustenido, Sol, La, Si, Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A escala de La maior e formada por La, Si, Do sustenido, Re, Mi, Fa sustenido, Sol sustenido."
+                      },
+                      {
+                          "id":  "scales_017",
+                          "prompt":  "Qual e o 3 grau da escala de La maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de La maior, o 3 grau e Do sustenido."
+                      },
+                      {
+                          "id":  "scales_018",
+                          "prompt":  "Qual e o 6 grau da escala de La maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Graus"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de La maior, o 6 grau e Fa sustenido."
+                      },
+                      {
+                          "id":  "scales_019",
+                          "prompt":  "Qual nota NAO pertence a escala de La maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Treino auditivo"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "D",
+                          "explanation":  "Si bemol nao faz parte da escala de La maior."
+                      },
+                      {
+                          "id":  "scales_020",
+                          "prompt":  "Quais alteracoes aparecem na escala de La maior?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Armaduras"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa sustenido, Do sustenido e Sol sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Nenhuma alteracao"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido e Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Ao construir La maior, as notas alteradas sao: Fa sustenido, Do sustenido e Sol sustenido."
+                      },
+                      {
+                          "id":  "scales_021",
+                          "prompt":  "Qual sequencia representa corretamente a escala de Fa maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, Sol, La, Si bemol, Do, Re, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Re, Mi, Fa, Sol, La, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, La, Si, Do, Re, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Mi, Fa sustenido, Sol, La, Si, Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A escala de Fa maior e formada por Fa, Sol, La, Si bemol, Do, Re, Mi."
+                      },
+                      {
+                          "id":  "scales_022",
+                          "prompt":  "Qual e o 3 grau da escala de Fa maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Fa maior, o 3 grau e La."
+                      },
+                      {
+                          "id":  "scales_023",
+                          "prompt":  "Qual e o 6 grau da escala de Fa maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Graus"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Fa maior, o 6 grau e Re."
+                      },
+                      {
+                          "id":  "scales_024",
+                          "prompt":  "Qual nota NAO pertence a escala de Fa maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Treino auditivo"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "D",
+                          "explanation":  "Fa sustenido nao faz parte da escala de Fa maior."
+                      },
+                      {
+                          "id":  "scales_025",
+                          "prompt":  "Quais alteracoes aparecem na escala de Fa maior?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Armaduras"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Nenhuma alteracao"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido e Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Ao construir Fa maior, as notas alteradas sao: Si bemol."
+                      },
+                      {
+                          "id":  "scales_026",
+                          "prompt":  "Qual sequencia representa corretamente a escala de Si bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si bemol, Do, Re, Mi bemol, Fa, Sol, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Re, Mi, Fa, Sol, La, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, La, Si, Do, Re, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Mi, Fa sustenido, Sol, La, Si, Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A escala de Si bemol maior e formada por Si bemol, Do, Re, Mi bemol, Fa, Sol, La."
+                      },
+                      {
+                          "id":  "scales_027",
+                          "prompt":  "Qual e o 3 grau da escala de Si bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Si bemol maior, o 3 grau e Re."
+                      },
+                      {
+                          "id":  "scales_028",
+                          "prompt":  "Qual e o 6 grau da escala de Si bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Graus"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Si bemol maior, o 6 grau e Sol."
+                      },
+                      {
+                          "id":  "scales_029",
+                          "prompt":  "Qual nota NAO pertence a escala de Si bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Treino auditivo"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "D",
+                          "explanation":  "Fa sustenido nao faz parte da escala de Si bemol maior."
+                      },
+                      {
+                          "id":  "scales_030",
+                          "prompt":  "Quais alteracoes aparecem na escala de Si bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Armaduras"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si bemol e Mi bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Nenhuma alteracao"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido e Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Ao construir Si bemol maior, as notas alteradas sao: Si bemol e Mi bemol."
+                      },
+                      {
+                          "id":  "scales_031",
+                          "prompt":  "Qual sequencia representa corretamente a escala de Mi bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi bemol, Fa, Sol, La bemol, Si bemol, Do, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Re, Mi, Fa, Sol, La, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, La, Si, Do, Re, Mi, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, Mi, Fa sustenido, Sol, La, Si, Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A escala de Mi bemol maior e formada por Mi bemol, Fa, Sol, La bemol, Si bemol, Do, Re."
+                      },
+                      {
+                          "id":  "scales_032",
+                          "prompt":  "Qual e o 3 grau da escala de Mi bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Escalas"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Mi bemol maior, o 3 grau e Sol."
+                      },
+                      {
+                          "id":  "scales_033",
+                          "prompt":  "Qual e o 6 grau da escala de Mi bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Graus"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi bemol"
+                                          }
+                                      ],
+                          "correctOptionId":  "B",
+                          "explanation":  "Na escala de Mi bemol maior, o 6 grau e Do."
+                      },
+                      {
+                          "id":  "scales_034",
+                          "prompt":  "Qual nota NAO pertence a escala de Mi bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Treino auditivo"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si bemol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "D",
+                          "explanation":  "Fa sustenido nao faz parte da escala de Mi bemol maior."
+                      },
+                      {
+                          "id":  "scales_035",
+                          "prompt":  "Quais alteracoes aparecem na escala de Mi bemol maior?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "SCALE_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "",
+                          "studyGroups":  [
+                                              "Escalas",
+                                              "Armaduras"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si bemol, Mi bemol e La bemol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Nenhuma alteracao"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa sustenido e Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Ao construir Mi bemol maior, as notas alteradas sao: Si bemol, Mi bemol e La bemol."
+                      }
+                  ]
+}

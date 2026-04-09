@@ -1,0 +1,1164 @@
+{
+    "topic":  {
+                  "id":  "ninth-chords",
+                  "title":  "Acordes com nona",
+                  "description":  "Extensoes harmonicas com a nona adicionada ou tensionada."
+              },
+    "questions":  [
+                      {
+                          "id":  "ninth_chords_001",
+                          "prompt":  "Qual nota representa a 9 do acorde construido sobre Do?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A 9 corresponde ao mesmo nome do 2 grau em outra oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_002",
+                          "prompt":  "Quais notas formam o acorde de Do(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Mi, Sol, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Mi bemol, Sol, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Mi, Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Sol, Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde add9 adiciona a nona a triade maior sem obrigar a setima."
+                      },
+                      {
+                          "id":  "ninth_chords_003",
+                          "prompt":  "Quais notas formam o acorde de Dom(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do, Mi bemol, Sol, Re"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do, Mi, Sol, Re"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do, Mi bemol, Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Do, Sol, Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde m(add9) combina terca menor, quinta justa e a nona."
+                      },
+                      {
+                          "id":  "ninth_chords_004",
+                          "prompt":  "O conjunto Do, Mi, Sol, Re corresponde a qual acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do(add9)"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Dom(add9)"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do7"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Dosus2"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Esse conjunto mostra a triade maior mais a nona adicionada."
+                      },
+                      {
+                          "id":  "ninth_chords_005",
+                          "prompt":  "Em Do(add9), a 9 equivale a qual grau simples da escala?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Segunda maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Terca maior"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Quarta justa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Setima menor"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A nona e o mesmo nome da segunda, apenas deslocada para a proxima oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_006",
+                          "prompt":  "Qual nota representa a 9 do acorde construido sobre Re?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A 9 corresponde ao mesmo nome do 2 grau em outra oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_007",
+                          "prompt":  "Quais notas formam o acorde de Re(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Fa sustenido, La, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Fa, La, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Fa sustenido, Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, La, Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde add9 adiciona a nona a triade maior sem obrigar a setima."
+                      },
+                      {
+                          "id":  "ninth_chords_008",
+                          "prompt":  "Quais notas formam o acorde de Rem(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re, Fa, La, Mi"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re, Fa sustenido, La, Mi"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re, Fa, Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Re, La, Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde m(add9) combina terca menor, quinta justa e a nona."
+                      },
+                      {
+                          "id":  "ninth_chords_009",
+                          "prompt":  "O conjunto Re, Fa sustenido, La, Mi corresponde a qual acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Re(add9)"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Rem(add9)"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re7"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Resus2"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Esse conjunto mostra a triade maior mais a nona adicionada."
+                      },
+                      {
+                          "id":  "ninth_chords_010",
+                          "prompt":  "Em Re(add9), a 9 equivale a qual grau simples da escala?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Segunda maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Terca maior"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Quarta justa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Setima menor"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A nona e o mesmo nome da segunda, apenas deslocada para a proxima oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_011",
+                          "prompt":  "Qual nota representa a 9 do acorde construido sobre Mi?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A 9 corresponde ao mesmo nome do 2 grau em outra oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_012",
+                          "prompt":  "Quais notas formam o acorde de Mi(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, Sol sustenido, Si, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, Sol, Si, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, Sol sustenido, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, Si, Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde add9 adiciona a nona a triade maior sem obrigar a setima."
+                      },
+                      {
+                          "id":  "ninth_chords_013",
+                          "prompt":  "Quais notas formam o acorde de Mim(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi, Sol, Si, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mi, Sol sustenido, Si, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi, Sol, Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mi, Si, Fa sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde m(add9) combina terca menor, quinta justa e a nona."
+                      },
+                      {
+                          "id":  "ninth_chords_014",
+                          "prompt":  "O conjunto Mi, Sol sustenido, Si, Fa sustenido corresponde a qual acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Mi(add9)"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mim(add9)"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi7"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Misus2"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Esse conjunto mostra a triade maior mais a nona adicionada."
+                      },
+                      {
+                          "id":  "ninth_chords_015",
+                          "prompt":  "Em Mi(add9), a 9 equivale a qual grau simples da escala?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Segunda maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Terca maior"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Quarta justa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Setima menor"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A nona e o mesmo nome da segunda, apenas deslocada para a proxima oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_016",
+                          "prompt":  "Qual nota representa a 9 do acorde construido sobre Fa?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Do"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A 9 corresponde ao mesmo nome do 2 grau em outra oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_017",
+                          "prompt":  "Quais notas formam o acorde de Fa(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, La, Do, Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, La bemol, Do, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, La, Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, Do, Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde add9 adiciona a nona a triade maior sem obrigar a setima."
+                      },
+                      {
+                          "id":  "ninth_chords_018",
+                          "prompt":  "Quais notas formam o acorde de Fam(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa, La bemol, Do, Sol"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fa, La, Do, Sol"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa, La bemol, Sol"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fa, Do, Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde m(add9) combina terca menor, quinta justa e a nona."
+                      },
+                      {
+                          "id":  "ninth_chords_019",
+                          "prompt":  "O conjunto Fa, La, Do, Sol corresponde a qual acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Fa(add9)"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Fam(add9)"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa7"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Fasus2"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Esse conjunto mostra a triade maior mais a nona adicionada."
+                      },
+                      {
+                          "id":  "ninth_chords_020",
+                          "prompt":  "Em Fa(add9), a 9 equivale a qual grau simples da escala?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Segunda maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Terca maior"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Quarta justa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Setima menor"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A nona e o mesmo nome da segunda, apenas deslocada para a proxima oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_021",
+                          "prompt":  "Qual nota representa a 9 do acorde construido sobre Sol?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Re"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A 9 corresponde ao mesmo nome do 2 grau em outra oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_022",
+                          "prompt":  "Quais notas formam o acorde de Sol(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, Si, Re, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, Si bemol, Re, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, Si, La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, Re, La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde add9 adiciona a nona a triade maior sem obrigar a setima."
+                      },
+                      {
+                          "id":  "ninth_chords_023",
+                          "prompt":  "Quais notas formam o acorde de Solm(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol, Si bemol, Re, La"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sol, Si, Re, La"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol, Si bemol, La"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sol, Re, La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde m(add9) combina terca menor, quinta justa e a nona."
+                      },
+                      {
+                          "id":  "ninth_chords_024",
+                          "prompt":  "O conjunto Sol, Si, Re, La corresponde a qual acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Sol(add9)"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Solm(add9)"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sol7"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Solsus2"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Esse conjunto mostra a triade maior mais a nona adicionada."
+                      },
+                      {
+                          "id":  "ninth_chords_025",
+                          "prompt":  "Em Sol(add9), a 9 equivale a qual grau simples da escala?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Segunda maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Terca maior"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Quarta justa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Setima menor"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A nona e o mesmo nome da segunda, apenas deslocada para a proxima oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_026",
+                          "prompt":  "Qual nota representa a 9 do acorde construido sobre La?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Do sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Mi"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A 9 corresponde ao mesmo nome do 2 grau em outra oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_027",
+                          "prompt":  "Quais notas formam o acorde de La(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Do sustenido, Mi, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Do, Mi, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Do sustenido, Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Mi, Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde add9 adiciona a nona a triade maior sem obrigar a setima."
+                      },
+                      {
+                          "id":  "ninth_chords_028",
+                          "prompt":  "Quais notas formam o acorde de Lam(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La, Do, Mi, Si"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "La, Do sustenido, Mi, Si"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La, Do, Si"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "La, Mi, Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde m(add9) combina terca menor, quinta justa e a nona."
+                      },
+                      {
+                          "id":  "ninth_chords_029",
+                          "prompt":  "O conjunto La, Do sustenido, Mi, Si corresponde a qual acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "La(add9)"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Lam(add9)"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "La7"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Lasus2"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Esse conjunto mostra a triade maior mais a nona adicionada."
+                      },
+                      {
+                          "id":  "ninth_chords_030",
+                          "prompt":  "Em La(add9), a 9 equivale a qual grau simples da escala?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Segunda maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Terca maior"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Quarta justa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Setima menor"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A nona e o mesmo nome da segunda, apenas deslocada para a proxima oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_031",
+                          "prompt":  "Qual nota representa a 9 do acorde construido sobre Si?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Do sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Re sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Fa sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A 9 corresponde ao mesmo nome do 2 grau em outra oitava."
+                      },
+                      {
+                          "id":  "ninth_chords_032",
+                          "prompt":  "Quais notas formam o acorde de Si(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Re sustenido, Fa sustenido, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Re, Fa sustenido, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Re sustenido, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Fa sustenido, Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde add9 adiciona a nona a triade maior sem obrigar a setima."
+                      },
+                      {
+                          "id":  "ninth_chords_033",
+                          "prompt":  "Quais notas formam o acorde de Sim(add9)?",
+                          "supportingText":  "",
+                          "difficulty":  "INTERMEDIATE",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si, Re, Fa sustenido, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Si, Re sustenido, Fa sustenido, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si, Re, Do sustenido"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Si, Fa sustenido, Do sustenido"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "O acorde m(add9) combina terca menor, quinta justa e a nona."
+                      },
+                      {
+                          "id":  "ninth_chords_034",
+                          "prompt":  "O conjunto Si, Re sustenido, Fa sustenido, Do sustenido corresponde a qual acorde?",
+                          "supportingText":  "",
+                          "difficulty":  "ADVANCED",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Harmonia",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Si(add9)"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sim(add9)"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Si7"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sisus2"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "Esse conjunto mostra a triade maior mais a nona adicionada."
+                      },
+                      {
+                          "id":  "ninth_chords_035",
+                          "prompt":  "Em Si(add9), a 9 equivale a qual grau simples da escala?",
+                          "supportingText":  "",
+                          "difficulty":  "BEGINNER",
+                          "contentType":  "CHORD_CONSTRUCTION",
+                          "tonality":  "",
+                          "chordCategory":  "Com nona",
+                          "studyGroups":  [
+                                              "Fundamentos",
+                                              "Extensoes"
+                                          ],
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Segunda maior"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Terca maior"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Quarta justa"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Setima menor"
+                                          }
+                                      ],
+                          "correctOptionId":  "A",
+                          "explanation":  "A nona e o mesmo nome da segunda, apenas deslocada para a proxima oitava."
+                      }
+                  ]
+}
