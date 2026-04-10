@@ -1,1129 +1,1129 @@
 {
-    "topic":  {
-                  "id":  "general-theory",
-                  "title":  "Teoria musical geral",
-                  "description":  "Fundamentos basicos para leitura e compreensao da linguagem musical."
-              },
-    "questions":  [
-                      {
-                          "id":  "general_theory_001",
-                          "prompt":  "Na teoria musical, qual conceito descreve a organizacao das duracoes e pausas ao longo do tempo?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Ritmo e o conceito ligado a a organizacao das duracoes e pausas ao longo do tempo."
-                      },
-                      {
-                          "id":  "general_theory_002",
-                          "prompt":  "A acao de manter o pulso e subdividir valores esta relacionada principalmente a qual elemento musical?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse contexto descreve Ritmo."
-                      },
-                      {
-                          "id":  "general_theory_003",
-                          "prompt":  "Quando o musico altera a distribuicao temporal das notas, ele esta mexendo em que?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Alterar a distribuicao temporal das notas significa mexer em Ritmo."
-                      },
-                      {
-                          "id":  "general_theory_004",
-                          "prompt":  "Qual opcao descreve corretamente Ritmo?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "organiza sons e silencios no tempo"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "representa apenas a grafia das pausas"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "indica somente a tonalidade da obra"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "serve apenas para nomear instrumentos"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Ritmo organiza sons e silencios no tempo."
-                      },
-                      {
-                          "id":  "general_theory_005",
-                          "prompt":  "Em exercicios teoricos, o conceito de Ritmo costuma ser estudado para compreender qual aspecto?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "organiza sons e silencios no tempo"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "a quantidade fixa de linhas do pentagrama"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "a ordem obrigatoria das armaduras de clave"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "o material de construcao do instrumento"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O estudo de Ritmo ajuda a entender como a musica organiza sons e silencios no tempo."
-                      },
-                      {
-                          "id":  "general_theory_006",
-                          "prompt":  "Na teoria musical, qual conceito descreve a sucessao linear de notas percebida como uma frase?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Melodia e o conceito ligado a a sucessao linear de notas percebida como uma frase."
-                      },
-                      {
-                          "id":  "general_theory_007",
-                          "prompt":  "A acao de cantar uma linha de notas uma apos a outra esta relacionada principalmente a qual elemento musical?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse contexto descreve Melodia."
-                      },
-                      {
-                          "id":  "general_theory_008",
-                          "prompt":  "Quando o musico altera a construcao de uma linha musical, ele esta mexendo em que?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Alterar a construcao de uma linha musical significa mexer em Melodia."
-                      },
-                      {
-                          "id":  "general_theory_009",
-                          "prompt":  "Qual opcao descreve corretamente Melodia?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "forma uma sequencia horizontal de notas"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "representa apenas a grafia das pausas"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "indica somente a tonalidade da obra"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "serve apenas para nomear instrumentos"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Melodia forma uma sequencia horizontal de notas."
-                      },
-                      {
-                          "id":  "general_theory_010",
-                          "prompt":  "Em exercicios teoricos, o conceito de Melodia costuma ser estudado para compreender qual aspecto?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "forma uma sequencia horizontal de notas"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "a quantidade fixa de linhas do pentagrama"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "a ordem obrigatoria das armaduras de clave"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "o material de construcao do instrumento"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O estudo de Melodia ajuda a entender como a musica forma uma sequencia horizontal de notas."
-                      },
-                      {
-                          "id":  "general_theory_011",
-                          "prompt":  "Na teoria musical, qual conceito descreve a combinacao simultanea de sons e acordes?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Harmonia e o conceito ligado a a combinacao simultanea de sons e acordes."
-                      },
-                      {
-                          "id":  "general_theory_012",
-                          "prompt":  "A acao de ouvir notas tocadas ao mesmo tempo sustentando a musica esta relacionada principalmente a qual elemento musical?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse contexto descreve Harmonia."
-                      },
-                      {
-                          "id":  "general_theory_013",
-                          "prompt":  "Quando o musico altera o encadeamento de acordes, ele esta mexendo em que?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Harmonia"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Timbre"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Alterar o encadeamento de acordes significa mexer em Harmonia."
-                      },
-                      {
-                          "id":  "general_theory_014",
-                          "prompt":  "Qual opcao descreve corretamente Harmonia?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "trata da relacao vertical entre sons"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "representa apenas a grafia das pausas"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "indica somente a tonalidade da obra"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "serve apenas para nomear instrumentos"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Harmonia trata da relacao vertical entre sons."
-                      },
-                      {
-                          "id":  "general_theory_015",
-                          "prompt":  "Em exercicios teoricos, o conceito de Harmonia costuma ser estudado para compreender qual aspecto?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "trata da relacao vertical entre sons"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "a quantidade fixa de linhas do pentagrama"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "a ordem obrigatoria das armaduras de clave"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "o material de construcao do instrumento"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O estudo de Harmonia ajuda a entender como a musica trata da relacao vertical entre sons."
-                      },
-                      {
-                          "id":  "general_theory_016",
-                          "prompt":  "Na teoria musical, qual conceito descreve a caracteristica que diferencia duas fontes sonoras tocando a mesma nota?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Timbre"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Timbre e o conceito ligado a a caracteristica que diferencia duas fontes sonoras tocando a mesma nota."
-                      },
-                      {
-                          "id":  "general_theory_017",
-                          "prompt":  "A acao de distinguir piano e violao tocando o mesmo Do esta relacionada principalmente a qual elemento musical?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Timbre"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse contexto descreve Timbre."
-                      },
-                      {
-                          "id":  "general_theory_018",
-                          "prompt":  "Quando o musico altera a cor ou identidade do som, ele esta mexendo em que?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Timbre"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Alterar a cor ou identidade do som significa mexer em Timbre."
-                      },
-                      {
-                          "id":  "general_theory_019",
-                          "prompt":  "Qual opcao descreve corretamente Timbre?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "permite reconhecer a fonte sonora"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "representa apenas a grafia das pausas"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "indica somente a tonalidade da obra"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "serve apenas para nomear instrumentos"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Timbre permite reconhecer a fonte sonora."
-                      },
-                      {
-                          "id":  "general_theory_020",
-                          "prompt":  "Em exercicios teoricos, o conceito de Timbre costuma ser estudado para compreender qual aspecto?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "permite reconhecer a fonte sonora"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "a quantidade fixa de linhas do pentagrama"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "a ordem obrigatoria das armaduras de clave"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "o material de construcao do instrumento"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O estudo de Timbre ajuda a entender como a musica permite reconhecer a fonte sonora."
-                      },
-                      {
-                          "id":  "general_theory_021",
-                          "prompt":  "Na teoria musical, qual conceito descreve a forca ou volume com que um som e executado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Intensidade"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Intensidade e o conceito ligado a a forca ou volume com que um som e executado."
-                      },
-                      {
-                          "id":  "general_theory_022",
-                          "prompt":  "A acao de alternar entre piano e forte esta relacionada principalmente a qual elemento musical?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Intensidade"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse contexto descreve Intensidade."
-                      },
-                      {
-                          "id":  "general_theory_023",
-                          "prompt":  "Quando o musico altera a dinamica do som, ele esta mexendo em que?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Intensidade"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Alterar a dinamica do som significa mexer em Intensidade."
-                      },
-                      {
-                          "id":  "general_theory_024",
-                          "prompt":  "Qual opcao descreve corretamente Intensidade?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "indica o grau de forca sonora"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "representa apenas a grafia das pausas"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "indica somente a tonalidade da obra"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "serve apenas para nomear instrumentos"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Intensidade indica o grau de forca sonora."
-                      },
-                      {
-                          "id":  "general_theory_025",
-                          "prompt":  "Em exercicios teoricos, o conceito de Intensidade costuma ser estudado para compreender qual aspecto?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "indica o grau de forca sonora"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "a quantidade fixa de linhas do pentagrama"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "a ordem obrigatoria das armaduras de clave"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "o material de construcao do instrumento"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O estudo de Intensidade ajuda a entender como a musica indica o grau de forca sonora."
-                      },
-                      {
-                          "id":  "general_theory_026",
-                          "prompt":  "Na teoria musical, qual conceito descreve a percepcao de grave e agudo entre sons?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Altura"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Altura e o conceito ligado a a percepcao de grave e agudo entre sons."
-                      },
-                      {
-                          "id":  "general_theory_027",
-                          "prompt":  "A acao de comparar um som grave com outro agudo esta relacionada principalmente a qual elemento musical?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Altura"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse contexto descreve Altura."
-                      },
-                      {
-                          "id":  "general_theory_028",
-                          "prompt":  "Quando o musico altera a posicao do som entre grave e agudo, ele esta mexendo em que?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Altura"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Alterar a posicao do som entre grave e agudo significa mexer em Altura."
-                      },
-                      {
-                          "id":  "general_theory_029",
-                          "prompt":  "Qual opcao descreve corretamente Altura?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "indica se o som e mais grave ou mais agudo"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "representa apenas a grafia das pausas"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "indica somente a tonalidade da obra"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "serve apenas para nomear instrumentos"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Altura indica se o som e mais grave ou mais agudo."
-                      },
-                      {
-                          "id":  "general_theory_030",
-                          "prompt":  "Em exercicios teoricos, o conceito de Altura costuma ser estudado para compreender qual aspecto?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "indica se o som e mais grave ou mais agudo"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "a quantidade fixa de linhas do pentagrama"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "a ordem obrigatoria das armaduras de clave"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "o material de construcao do instrumento"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O estudo de Altura ajuda a entender como a musica indica se o som e mais grave ou mais agudo."
-                      },
-                      {
-                          "id":  "general_theory_031",
-                          "prompt":  "Na teoria musical, qual conceito descreve a velocidade geral da execucao musical?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Andamento"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Andamento e o conceito ligado a a velocidade geral da execucao musical."
-                      },
-                      {
-                          "id":  "general_theory_032",
-                          "prompt":  "A acao de escolher se a musica sera lenta, moderada ou rapida esta relacionada principalmente a qual elemento musical?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Andamento"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse contexto descreve Andamento."
-                      },
-                      {
-                          "id":  "general_theory_033",
-                          "prompt":  "Quando o musico altera o tempo global de execucao, ele esta mexendo em que?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Andamento"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Ritmo"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Melodia"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Harmonia"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Alterar o tempo global de execucao significa mexer em Andamento."
-                      },
-                      {
-                          "id":  "general_theory_034",
-                          "prompt":  "Qual opcao descreve corretamente Andamento?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "define a velocidade da musica"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "representa apenas a grafia das pausas"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "indica somente a tonalidade da obra"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "serve apenas para nomear instrumentos"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Andamento define a velocidade da musica."
-                      },
-                      {
-                          "id":  "general_theory_035",
-                          "prompt":  "Em exercicios teoricos, o conceito de Andamento costuma ser estudado para compreender qual aspecto?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "define a velocidade da musica"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "a quantidade fixa de linhas do pentagrama"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "a ordem obrigatoria das armaduras de clave"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "o material de construcao do instrumento"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O estudo de Andamento ajuda a entender como a musica define a velocidade da musica."
-                      }
-                  ]
+  "topic": {
+    "id": "general-theory",
+    "title": "Teoria musical geral",
+    "description": "Fundamentos basicos para leitura e compreensao da linguagem musical."
+  },
+  "questions": [
+    {
+      "id": "general_theory_001",
+      "prompt": "Na teoria musical, qual conceito descreve a organizacao das duracoes e pausas ao longo do tempo?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ritmo"
+        },
+        {
+          "id": "B",
+          "text": "Melodia"
+        },
+        {
+          "id": "C",
+          "text": "Harmonia"
+        },
+        {
+          "id": "D",
+          "text": "Timbre"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ritmo e o conceito ligado a a organizacao das duracoes e pausas ao longo do tempo."
+    },
+    {
+      "id": "general_theory_002",
+      "prompt": "A acao de manter o pulso e subdividir valores esta relacionada principalmente a qual elemento musical?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Harmonia"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Timbre"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Esse contexto descreve Ritmo."
+    },
+    {
+      "id": "general_theory_003",
+      "prompt": "Quando o musico altera a distribuicao temporal das notas, ele esta mexendo em que?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Timbre"
+        },
+        {
+          "id": "B",
+          "text": "Melodia"
+        },
+        {
+          "id": "C",
+          "text": "Ritmo"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Alterar a distribuicao temporal das notas significa mexer em Ritmo."
+    },
+    {
+      "id": "general_theory_004",
+      "prompt": "Qual opcao descreve corretamente Ritmo?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "representa apenas a grafia das pausas"
+        },
+        {
+          "id": "B",
+          "text": "serve apenas para nomear instrumentos"
+        },
+        {
+          "id": "C",
+          "text": "indica somente a tonalidade da obra"
+        },
+        {
+          "id": "D",
+          "text": "organiza sons e silencios no tempo"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ritmo organiza sons e silencios no tempo."
+    },
+    {
+      "id": "general_theory_005",
+      "prompt": "Em exercicios teoricos, o conceito de Ritmo costuma ser estudado para compreender qual aspecto?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "organiza sons e silencios no tempo"
+        },
+        {
+          "id": "B",
+          "text": "a quantidade fixa de linhas do pentagrama"
+        },
+        {
+          "id": "C",
+          "text": "a ordem obrigatoria das armaduras de clave"
+        },
+        {
+          "id": "D",
+          "text": "o material de construcao do instrumento"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O estudo de Ritmo ajuda a entender como a musica organiza sons e silencios no tempo."
+    },
+    {
+      "id": "general_theory_006",
+      "prompt": "Na teoria musical, qual conceito descreve a sucessao linear de notas percebida como uma frase?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Timbre"
+        },
+        {
+          "id": "B",
+          "text": "Melodia"
+        },
+        {
+          "id": "C",
+          "text": "Harmonia"
+        },
+        {
+          "id": "D",
+          "text": "Ritmo"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Melodia e o conceito ligado a a sucessao linear de notas percebida como uma frase."
+    },
+    {
+      "id": "general_theory_007",
+      "prompt": "A acao de cantar uma linha de notas uma apos a outra esta relacionada principalmente a qual elemento musical?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ritmo"
+        },
+        {
+          "id": "B",
+          "text": "Harmonia"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Timbre"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Esse contexto descreve Melodia."
+    },
+    {
+      "id": "general_theory_008",
+      "prompt": "Quando o musico altera a construcao de uma linha musical, ele esta mexendo em que?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Harmonia"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Timbre"
+        },
+        {
+          "id": "D",
+          "text": "Melodia"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Alterar a construcao de uma linha musical significa mexer em Melodia."
+    },
+    {
+      "id": "general_theory_009",
+      "prompt": "Qual opcao descreve corretamente Melodia?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "forma uma sequencia horizontal de notas"
+        },
+        {
+          "id": "B",
+          "text": "representa apenas a grafia das pausas"
+        },
+        {
+          "id": "C",
+          "text": "indica somente a tonalidade da obra"
+        },
+        {
+          "id": "D",
+          "text": "serve apenas para nomear instrumentos"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Melodia forma uma sequencia horizontal de notas."
+    },
+    {
+      "id": "general_theory_010",
+      "prompt": "Em exercicios teoricos, o conceito de Melodia costuma ser estudado para compreender qual aspecto?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "a quantidade fixa de linhas do pentagrama"
+        },
+        {
+          "id": "B",
+          "text": "forma uma sequencia horizontal de notas"
+        },
+        {
+          "id": "C",
+          "text": "a ordem obrigatoria das armaduras de clave"
+        },
+        {
+          "id": "D",
+          "text": "o material de construcao do instrumento"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O estudo de Melodia ajuda a entender como a musica forma uma sequencia horizontal de notas."
+    },
+    {
+      "id": "general_theory_011",
+      "prompt": "Na teoria musical, qual conceito descreve a combinacao simultanea de sons e acordes?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Melodia"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Harmonia"
+        },
+        {
+          "id": "D",
+          "text": "Timbre"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Harmonia e o conceito ligado a a combinacao simultanea de sons e acordes."
+    },
+    {
+      "id": "general_theory_012",
+      "prompt": "A acao de ouvir notas tocadas ao mesmo tempo sustentando a musica esta relacionada principalmente a qual elemento musical?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Timbre"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Esse contexto descreve Harmonia."
+    },
+    {
+      "id": "general_theory_013",
+      "prompt": "Quando o musico altera o encadeamento de acordes, ele esta mexendo em que?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Harmonia"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Timbre"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Alterar o encadeamento de acordes significa mexer em Harmonia."
+    },
+    {
+      "id": "general_theory_014",
+      "prompt": "Qual opcao descreve corretamente Harmonia?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "indica somente a tonalidade da obra"
+        },
+        {
+          "id": "B",
+          "text": "trata da relacao vertical entre sons"
+        },
+        {
+          "id": "C",
+          "text": "representa apenas a grafia das pausas"
+        },
+        {
+          "id": "D",
+          "text": "serve apenas para nomear instrumentos"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Harmonia trata da relacao vertical entre sons."
+    },
+    {
+      "id": "general_theory_015",
+      "prompt": "Em exercicios teoricos, o conceito de Harmonia costuma ser estudado para compreender qual aspecto?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "o material de construcao do instrumento"
+        },
+        {
+          "id": "B",
+          "text": "a quantidade fixa de linhas do pentagrama"
+        },
+        {
+          "id": "C",
+          "text": "trata da relacao vertical entre sons"
+        },
+        {
+          "id": "D",
+          "text": "a ordem obrigatoria das armaduras de clave"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O estudo de Harmonia ajuda a entender como a musica trata da relacao vertical entre sons."
+    },
+    {
+      "id": "general_theory_016",
+      "prompt": "Na teoria musical, qual conceito descreve a caracteristica que diferencia duas fontes sonoras tocando a mesma nota?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ritmo"
+        },
+        {
+          "id": "B",
+          "text": "Harmonia"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Timbre"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Timbre e o conceito ligado a a caracteristica que diferencia duas fontes sonoras tocando a mesma nota."
+    },
+    {
+      "id": "general_theory_017",
+      "prompt": "A acao de distinguir piano e violao tocando o mesmo Do esta relacionada principalmente a qual elemento musical?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Timbre"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Esse contexto descreve Timbre."
+    },
+    {
+      "id": "general_theory_018",
+      "prompt": "Quando o musico altera a cor ou identidade do som, ele esta mexendo em que?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Harmonia"
+        },
+        {
+          "id": "B",
+          "text": "Timbre"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Ritmo"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Alterar a cor ou identidade do som significa mexer em Timbre."
+    },
+    {
+      "id": "general_theory_019",
+      "prompt": "Qual opcao descreve corretamente Timbre?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "representa apenas a grafia das pausas"
+        },
+        {
+          "id": "B",
+          "text": "indica somente a tonalidade da obra"
+        },
+        {
+          "id": "C",
+          "text": "permite reconhecer a fonte sonora"
+        },
+        {
+          "id": "D",
+          "text": "serve apenas para nomear instrumentos"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Timbre permite reconhecer a fonte sonora."
+    },
+    {
+      "id": "general_theory_020",
+      "prompt": "Em exercicios teoricos, o conceito de Timbre costuma ser estudado para compreender qual aspecto?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "a ordem obrigatoria das armaduras de clave"
+        },
+        {
+          "id": "B",
+          "text": "a quantidade fixa de linhas do pentagrama"
+        },
+        {
+          "id": "C",
+          "text": "o material de construcao do instrumento"
+        },
+        {
+          "id": "D",
+          "text": "permite reconhecer a fonte sonora"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O estudo de Timbre ajuda a entender como a musica permite reconhecer a fonte sonora."
+    },
+    {
+      "id": "general_theory_021",
+      "prompt": "Na teoria musical, qual conceito descreve a forca ou volume com que um som e executado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Intensidade"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Intensidade e o conceito ligado a a forca ou volume com que um som e executado."
+    },
+    {
+      "id": "general_theory_022",
+      "prompt": "A acao de alternar entre piano e forte esta relacionada principalmente a qual elemento musical?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ritmo"
+        },
+        {
+          "id": "B",
+          "text": "Intensidade"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Esse contexto descreve Intensidade."
+    },
+    {
+      "id": "general_theory_023",
+      "prompt": "Quando o musico altera a dinamica do som, ele esta mexendo em que?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Melodia"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Intensidade"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Alterar a dinamica do som significa mexer em Intensidade."
+    },
+    {
+      "id": "general_theory_024",
+      "prompt": "Qual opcao descreve corretamente Intensidade?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "serve apenas para nomear instrumentos"
+        },
+        {
+          "id": "B",
+          "text": "representa apenas a grafia das pausas"
+        },
+        {
+          "id": "C",
+          "text": "indica somente a tonalidade da obra"
+        },
+        {
+          "id": "D",
+          "text": "indica o grau de forca sonora"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Intensidade indica o grau de forca sonora."
+    },
+    {
+      "id": "general_theory_025",
+      "prompt": "Em exercicios teoricos, o conceito de Intensidade costuma ser estudado para compreender qual aspecto?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "indica o grau de forca sonora"
+        },
+        {
+          "id": "B",
+          "text": "a quantidade fixa de linhas do pentagrama"
+        },
+        {
+          "id": "C",
+          "text": "a ordem obrigatoria das armaduras de clave"
+        },
+        {
+          "id": "D",
+          "text": "o material de construcao do instrumento"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O estudo de Intensidade ajuda a entender como a musica indica o grau de forca sonora."
+    },
+    {
+      "id": "general_theory_026",
+      "prompt": "Na teoria musical, qual conceito descreve a percepcao de grave e agudo entre sons?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Melodia"
+        },
+        {
+          "id": "B",
+          "text": "Altura"
+        },
+        {
+          "id": "C",
+          "text": "Ritmo"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Altura e o conceito ligado a a percepcao de grave e agudo entre sons."
+    },
+    {
+      "id": "general_theory_027",
+      "prompt": "A acao de comparar um som grave com outro agudo esta relacionada principalmente a qual elemento musical?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Harmonia"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Altura"
+        },
+        {
+          "id": "D",
+          "text": "Melodia"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Esse contexto descreve Altura."
+    },
+    {
+      "id": "general_theory_028",
+      "prompt": "Quando o musico altera a posicao do som entre grave e agudo, ele esta mexendo em que?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ritmo"
+        },
+        {
+          "id": "B",
+          "text": "Harmonia"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Altura"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Alterar a posicao do som entre grave e agudo significa mexer em Altura."
+    },
+    {
+      "id": "general_theory_029",
+      "prompt": "Qual opcao descreve corretamente Altura?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "indica se o som e mais grave ou mais agudo"
+        },
+        {
+          "id": "B",
+          "text": "representa apenas a grafia das pausas"
+        },
+        {
+          "id": "C",
+          "text": "indica somente a tonalidade da obra"
+        },
+        {
+          "id": "D",
+          "text": "serve apenas para nomear instrumentos"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Altura indica se o som e mais grave ou mais agudo."
+    },
+    {
+      "id": "general_theory_030",
+      "prompt": "Em exercicios teoricos, o conceito de Altura costuma ser estudado para compreender qual aspecto?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "o material de construcao do instrumento"
+        },
+        {
+          "id": "B",
+          "text": "indica se o som e mais grave ou mais agudo"
+        },
+        {
+          "id": "C",
+          "text": "a ordem obrigatoria das armaduras de clave"
+        },
+        {
+          "id": "D",
+          "text": "a quantidade fixa de linhas do pentagrama"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O estudo de Altura ajuda a entender como a musica indica se o som e mais grave ou mais agudo."
+    },
+    {
+      "id": "general_theory_031",
+      "prompt": "Na teoria musical, qual conceito descreve a velocidade geral da execucao musical?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Ritmo"
+        },
+        {
+          "id": "B",
+          "text": "Melodia"
+        },
+        {
+          "id": "C",
+          "text": "Andamento"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Andamento e o conceito ligado a a velocidade geral da execucao musical."
+    },
+    {
+      "id": "general_theory_032",
+      "prompt": "A acao de escolher se a musica sera lenta, moderada ou rapida esta relacionada principalmente a qual elemento musical?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Melodia"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Harmonia"
+        },
+        {
+          "id": "D",
+          "text": "Andamento"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Esse contexto descreve Andamento."
+    },
+    {
+      "id": "general_theory_033",
+      "prompt": "Quando o musico altera o tempo global de execucao, ele esta mexendo em que?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Andamento"
+        },
+        {
+          "id": "B",
+          "text": "Ritmo"
+        },
+        {
+          "id": "C",
+          "text": "Melodia"
+        },
+        {
+          "id": "D",
+          "text": "Harmonia"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Alterar o tempo global de execucao significa mexer em Andamento."
+    },
+    {
+      "id": "general_theory_034",
+      "prompt": "Qual opcao descreve corretamente Andamento?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "representa apenas a grafia das pausas"
+        },
+        {
+          "id": "B",
+          "text": "define a velocidade da musica"
+        },
+        {
+          "id": "C",
+          "text": "indica somente a tonalidade da obra"
+        },
+        {
+          "id": "D",
+          "text": "serve apenas para nomear instrumentos"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Andamento define a velocidade da musica."
+    },
+    {
+      "id": "general_theory_035",
+      "prompt": "Em exercicios teoricos, o conceito de Andamento costuma ser estudado para compreender qual aspecto?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "a ordem obrigatoria das armaduras de clave"
+        },
+        {
+          "id": "B",
+          "text": "a quantidade fixa de linhas do pentagrama"
+        },
+        {
+          "id": "C",
+          "text": "define a velocidade da musica"
+        },
+        {
+          "id": "D",
+          "text": "o material de construcao do instrumento"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O estudo de Andamento ajuda a entender como a musica define a velocidade da musica."
+    }
+  ]
 }

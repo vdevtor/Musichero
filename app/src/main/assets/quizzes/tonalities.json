@@ -1,1164 +1,1164 @@
 {
-    "topic":  {
-                  "id":  "tonalities",
-                  "title":  "Tonalidades",
-                  "description":  "Armaduras de clave, centros tonais e identificacao de tonalidade."
-              },
-    "questions":  [
-                      {
-                          "id":  "tonalities_001",
-                          "prompt":  "Qual armadura de clave corresponde a tonalidade de Do maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Nenhum acidente na armadura"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Um sustenido: Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Dois sustenidos: Fa sustenido e Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A tonalidade de Do maior usa a armadura: Nenhum acidente na armadura."
-                      },
-                      {
-                          "id":  "tonalities_002",
-                          "prompt":  "Qual e a relativa menor de Do maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Relativas"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A relativa menor de Do maior e La menor."
-                      },
-                      {
-                          "id":  "tonalities_003",
-                          "prompt":  "Quais notas aparecem alteradas na armadura de Do maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Nenhuma"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido e Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido, Do sustenido e Sol sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na armadura de Do maior, aparecem: Nenhuma."
-                      },
-                      {
-                          "id":  "tonalities_004",
-                          "prompt":  "Quantos acidentes ha na armadura de Do maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "0 acidentes"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "1 acidente"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "2 acidentes"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "3 acidentes"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A armadura de Do maior tem 0 acidentes."
-                      },
-                      {
-                          "id":  "tonalities_005",
-                          "prompt":  "Qual tonalidade usa a armadura descrita como \u0027Nenhum acidente na armadura\u0027?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Reconhecimento"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A descricao \u0027Nenhum acidente na armadura\u0027 corresponde a tonalidade de Do maior."
-                      },
-                      {
-                          "id":  "tonalities_006",
-                          "prompt":  "Qual armadura de clave corresponde a tonalidade de Sol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Um sustenido: Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhum acidente na armadura"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Dois sustenidos: Fa sustenido e Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A tonalidade de Sol maior usa a armadura: Um sustenido: Fa sustenido."
-                      },
-                      {
-                          "id":  "tonalities_007",
-                          "prompt":  "Qual e a relativa menor de Sol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Relativas"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A relativa menor de Sol maior e Mi menor."
-                      },
-                      {
-                          "id":  "tonalities_008",
-                          "prompt":  "Quais notas aparecem alteradas na armadura de Sol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhuma"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido e Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido, Do sustenido e Sol sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na armadura de Sol maior, aparecem: Fa sustenido."
-                      },
-                      {
-                          "id":  "tonalities_009",
-                          "prompt":  "Quantos acidentes ha na armadura de Sol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "1 acidente"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "0 acidentes"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "2 acidentes"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "3 acidentes"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A armadura de Sol maior tem 1 acidente."
-                      },
-                      {
-                          "id":  "tonalities_010",
-                          "prompt":  "Qual tonalidade usa a armadura descrita como \u0027Um sustenido: Fa sustenido\u0027?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Reconhecimento"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A descricao \u0027Um sustenido: Fa sustenido\u0027 corresponde a tonalidade de Sol maior."
-                      },
-                      {
-                          "id":  "tonalities_011",
-                          "prompt":  "Qual armadura de clave corresponde a tonalidade de Re maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Dois sustenidos: Fa sustenido e Do sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhum acidente na armadura"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Um sustenido: Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A tonalidade de Re maior usa a armadura: Dois sustenidos: Fa sustenido e Do sustenido."
-                      },
-                      {
-                          "id":  "tonalities_012",
-                          "prompt":  "Qual e a relativa menor de Re maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Relativas"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A relativa menor de Re maior e Si menor."
-                      },
-                      {
-                          "id":  "tonalities_013",
-                          "prompt":  "Quais notas aparecem alteradas na armadura de Re maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido e Do sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhuma"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido, Do sustenido e Sol sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na armadura de Re maior, aparecem: Fa sustenido e Do sustenido."
-                      },
-                      {
-                          "id":  "tonalities_014",
-                          "prompt":  "Quantos acidentes ha na armadura de Re maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "2 acidentes"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "0 acidentes"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "1 acidente"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "3 acidentes"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A armadura de Re maior tem 2 acidentes."
-                      },
-                      {
-                          "id":  "tonalities_015",
-                          "prompt":  "Qual tonalidade usa a armadura descrita como \u0027Dois sustenidos: Fa sustenido e Do sustenido\u0027?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Reconhecimento"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A descricao \u0027Dois sustenidos: Fa sustenido e Do sustenido\u0027 corresponde a tonalidade de Re maior."
-                      },
-                      {
-                          "id":  "tonalities_016",
-                          "prompt":  "Qual armadura de clave corresponde a tonalidade de La maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhum acidente na armadura"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Um sustenido: Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Dois sustenidos: Fa sustenido e Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A tonalidade de La maior usa a armadura: Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido."
-                      },
-                      {
-                          "id":  "tonalities_017",
-                          "prompt":  "Qual e a relativa menor de La maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Relativas"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A relativa menor de La maior e Fa sustenido menor."
-                      },
-                      {
-                          "id":  "tonalities_018",
-                          "prompt":  "Quais notas aparecem alteradas na armadura de La maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido, Do sustenido e Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhuma"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido e Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na armadura de La maior, aparecem: Fa sustenido, Do sustenido e Sol sustenido."
-                      },
-                      {
-                          "id":  "tonalities_019",
-                          "prompt":  "Quantos acidentes ha na armadura de La maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "3 acidentes"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "0 acidentes"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "1 acidente"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "2 acidentes"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A armadura de La maior tem 3 acidentes."
-                      },
-                      {
-                          "id":  "tonalities_020",
-                          "prompt":  "Qual tonalidade usa a armadura descrita como \u0027Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido\u0027?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Reconhecimento"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A descricao \u0027Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido\u0027 corresponde a tonalidade de La maior."
-                      },
-                      {
-                          "id":  "tonalities_021",
-                          "prompt":  "Qual armadura de clave corresponde a tonalidade de Fa maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Um bemol: Si bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhum acidente na armadura"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Um sustenido: Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Dois sustenidos: Fa sustenido e Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A tonalidade de Fa maior usa a armadura: Um bemol: Si bemol."
-                      },
-                      {
-                          "id":  "tonalities_022",
-                          "prompt":  "Qual e a relativa menor de Fa maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Relativas"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A relativa menor de Fa maior e Re menor."
-                      },
-                      {
-                          "id":  "tonalities_023",
-                          "prompt":  "Quais notas aparecem alteradas na armadura de Fa maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhuma"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido e Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na armadura de Fa maior, aparecem: Si bemol."
-                      },
-                      {
-                          "id":  "tonalities_024",
-                          "prompt":  "Quantos acidentes ha na armadura de Fa maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "1 acidente"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "0 acidentes"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "1 acidente"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "2 acidentes"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A armadura de Fa maior tem 1 acidente."
-                      },
-                      {
-                          "id":  "tonalities_025",
-                          "prompt":  "Qual tonalidade usa a armadura descrita como \u0027Um bemol: Si bemol\u0027?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Reconhecimento"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A descricao \u0027Um bemol: Si bemol\u0027 corresponde a tonalidade de Fa maior."
-                      },
-                      {
-                          "id":  "tonalities_026",
-                          "prompt":  "Qual armadura de clave corresponde a tonalidade de Si bemol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Si bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Dois bemois: Si bemol e Mi bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhum acidente na armadura"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Um sustenido: Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Dois sustenidos: Fa sustenido e Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A tonalidade de Si bemol maior usa a armadura: Dois bemois: Si bemol e Mi bemol."
-                      },
-                      {
-                          "id":  "tonalities_027",
-                          "prompt":  "Qual e a relativa menor de Si bemol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Si bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Relativas"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A relativa menor de Si bemol maior e Sol menor."
-                      },
-                      {
-                          "id":  "tonalities_028",
-                          "prompt":  "Quais notas aparecem alteradas na armadura de Si bemol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Si bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si bemol e Mi bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhuma"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido e Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na armadura de Si bemol maior, aparecem: Si bemol e Mi bemol."
-                      },
-                      {
-                          "id":  "tonalities_029",
-                          "prompt":  "Quantos acidentes ha na armadura de Si bemol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Si bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "2 acidentes"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "0 acidentes"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "1 acidente"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "2 acidentes"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A armadura de Si bemol maior tem 2 acidentes."
-                      },
-                      {
-                          "id":  "tonalities_030",
-                          "prompt":  "Qual tonalidade usa a armadura descrita como \u0027Dois bemois: Si bemol e Mi bemol\u0027?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Si bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Reconhecimento"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si bemol maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A descricao \u0027Dois bemois: Si bemol e Mi bemol\u0027 corresponde a tonalidade de Si bemol maior."
-                      },
-                      {
-                          "id":  "tonalities_031",
-                          "prompt":  "Qual armadura de clave corresponde a tonalidade de Mi bemol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Mi bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Tres bemois: Si bemol, Mi bemol e La bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhum acidente na armadura"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Um sustenido: Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Dois sustenidos: Fa sustenido e Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A tonalidade de Mi bemol maior usa a armadura: Tres bemois: Si bemol, Mi bemol e La bemol."
-                      },
-                      {
-                          "id":  "tonalities_032",
-                          "prompt":  "Qual e a relativa menor de Mi bemol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Mi bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Relativas"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A relativa menor de Mi bemol maior e Do menor."
-                      },
-                      {
-                          "id":  "tonalities_033",
-                          "prompt":  "Quais notas aparecem alteradas na armadura de Mi bemol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Mi bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si bemol, Mi bemol e La bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Nenhuma"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido e Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na armadura de Mi bemol maior, aparecem: Si bemol, Mi bemol e La bemol."
-                      },
-                      {
-                          "id":  "tonalities_034",
-                          "prompt":  "Quantos acidentes ha na armadura de Mi bemol maior?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Mi bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Armaduras"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "3 acidentes"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "0 acidentes"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "1 acidente"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "2 acidentes"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A armadura de Mi bemol maior tem 3 acidentes."
-                      },
-                      {
-                          "id":  "tonalities_035",
-                          "prompt":  "Qual tonalidade usa a armadura descrita como \u0027Tres bemois: Si bemol, Mi bemol e La bemol\u0027?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "KEY_SIGNATURE",
-                          "tonality":  "Mi bemol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Tonalidades",
-                                              "Reconhecimento"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi bemol maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A descricao \u0027Tres bemois: Si bemol, Mi bemol e La bemol\u0027 corresponde a tonalidade de Mi bemol maior."
-                      }
-                  ]
+  "topic": {
+    "id": "tonalities",
+    "title": "Tonalidades",
+    "description": "Armaduras de clave, centros tonais e identificacao de tonalidade."
+  },
+  "questions": [
+    {
+      "id": "tonalities_001",
+      "prompt": "Qual armadura de clave corresponde a tonalidade de Do maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Nenhum acidente na armadura"
+        },
+        {
+          "id": "B",
+          "text": "Um sustenido: Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Dois sustenidos: Fa sustenido e Do sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A tonalidade de Do maior usa a armadura: Nenhum acidente na armadura."
+    },
+    {
+      "id": "tonalities_002",
+      "prompt": "Qual e a relativa menor de Do maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Relativas"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si menor"
+        },
+        {
+          "id": "B",
+          "text": "La menor"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A relativa menor de Do maior e La menor."
+    },
+    {
+      "id": "tonalities_003",
+      "prompt": "Quais notas aparecem alteradas na armadura de Do maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido, Do sustenido e Sol sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Nenhuma"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido e Do sustenido"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Na armadura de Do maior, aparecem: Nenhuma."
+    },
+    {
+      "id": "tonalities_004",
+      "prompt": "Quantos acidentes ha na armadura de Do maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1 acidente"
+        },
+        {
+          "id": "B",
+          "text": "3 acidentes"
+        },
+        {
+          "id": "C",
+          "text": "2 acidentes"
+        },
+        {
+          "id": "D",
+          "text": "0 acidentes"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A armadura de Do maior tem 0 acidentes."
+    },
+    {
+      "id": "tonalities_005",
+      "prompt": "Qual tonalidade usa a armadura descrita como 'Nenhum acidente na armadura'?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Reconhecimento"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do maior"
+        },
+        {
+          "id": "B",
+          "text": "Sol maior"
+        },
+        {
+          "id": "C",
+          "text": "Re maior"
+        },
+        {
+          "id": "D",
+          "text": "La maior"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A descricao 'Nenhum acidente na armadura' corresponde a tonalidade de Do maior."
+    },
+    {
+      "id": "tonalities_006",
+      "prompt": "Qual armadura de clave corresponde a tonalidade de Sol maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Um sustenido: Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Dois sustenidos: Fa sustenido e Do sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Nenhum acidente na armadura"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A tonalidade de Sol maior usa a armadura: Um sustenido: Fa sustenido."
+    },
+    {
+      "id": "tonalities_007",
+      "prompt": "Qual e a relativa menor de Sol maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Relativas"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La menor"
+        },
+        {
+          "id": "B",
+          "text": "Si menor"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A relativa menor de Sol maior e Mi menor."
+    },
+    {
+      "id": "tonalities_008",
+      "prompt": "Quais notas aparecem alteradas na armadura de Sol maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido e Do sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Nenhuma"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido, Do sustenido e Sol sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Na armadura de Sol maior, aparecem: Fa sustenido."
+    },
+    {
+      "id": "tonalities_009",
+      "prompt": "Quantos acidentes ha na armadura de Sol maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1 acidente"
+        },
+        {
+          "id": "B",
+          "text": "0 acidentes"
+        },
+        {
+          "id": "C",
+          "text": "2 acidentes"
+        },
+        {
+          "id": "D",
+          "text": "3 acidentes"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A armadura de Sol maior tem 1 acidente."
+    },
+    {
+      "id": "tonalities_010",
+      "prompt": "Qual tonalidade usa a armadura descrita como 'Um sustenido: Fa sustenido'?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Reconhecimento"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do maior"
+        },
+        {
+          "id": "B",
+          "text": "Sol maior"
+        },
+        {
+          "id": "C",
+          "text": "Re maior"
+        },
+        {
+          "id": "D",
+          "text": "La maior"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A descricao 'Um sustenido: Fa sustenido' corresponde a tonalidade de Sol maior."
+    },
+    {
+      "id": "tonalities_011",
+      "prompt": "Qual armadura de clave corresponde a tonalidade de Re maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Um sustenido: Fa sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Nenhum acidente na armadura"
+        },
+        {
+          "id": "C",
+          "text": "Dois sustenidos: Fa sustenido e Do sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A tonalidade de Re maior usa a armadura: Dois sustenidos: Fa sustenido e Do sustenido."
+    },
+    {
+      "id": "tonalities_012",
+      "prompt": "Qual e a relativa menor de Re maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Relativas"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido menor"
+        },
+        {
+          "id": "B",
+          "text": "La menor"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Si menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A relativa menor de Re maior e Si menor."
+    },
+    {
+      "id": "tonalities_013",
+      "prompt": "Quais notas aparecem alteradas na armadura de Re maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido e Do sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Nenhuma"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido, Do sustenido e Sol sustenido"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Na armadura de Re maior, aparecem: Fa sustenido e Do sustenido."
+    },
+    {
+      "id": "tonalities_014",
+      "prompt": "Quantos acidentes ha na armadura de Re maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "1 acidente"
+        },
+        {
+          "id": "B",
+          "text": "2 acidentes"
+        },
+        {
+          "id": "C",
+          "text": "0 acidentes"
+        },
+        {
+          "id": "D",
+          "text": "3 acidentes"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A armadura de Re maior tem 2 acidentes."
+    },
+    {
+      "id": "tonalities_015",
+      "prompt": "Qual tonalidade usa a armadura descrita como 'Dois sustenidos: Fa sustenido e Do sustenido'?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Reconhecimento"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La maior"
+        },
+        {
+          "id": "B",
+          "text": "Do maior"
+        },
+        {
+          "id": "C",
+          "text": "Re maior"
+        },
+        {
+          "id": "D",
+          "text": "Sol maior"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A descricao 'Dois sustenidos: Fa sustenido e Do sustenido' corresponde a tonalidade de Re maior."
+    },
+    {
+      "id": "tonalities_016",
+      "prompt": "Qual armadura de clave corresponde a tonalidade de La maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Nenhum acidente na armadura"
+        },
+        {
+          "id": "B",
+          "text": "Dois sustenidos: Fa sustenido e Do sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Um sustenido: Fa sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A tonalidade de La maior usa a armadura: Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido."
+    },
+    {
+      "id": "tonalities_017",
+      "prompt": "Qual e a relativa menor de La maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Relativas"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido menor"
+        },
+        {
+          "id": "B",
+          "text": "La menor"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Si menor"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A relativa menor de La maior e Fa sustenido menor."
+    },
+    {
+      "id": "tonalities_018",
+      "prompt": "Quais notas aparecem alteradas na armadura de La maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido e Do sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido, Do sustenido e Sol sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Nenhuma"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Na armadura de La maior, aparecem: Fa sustenido, Do sustenido e Sol sustenido."
+    },
+    {
+      "id": "tonalities_019",
+      "prompt": "Quantos acidentes ha na armadura de La maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "0 acidentes"
+        },
+        {
+          "id": "B",
+          "text": "1 acidente"
+        },
+        {
+          "id": "C",
+          "text": "3 acidentes"
+        },
+        {
+          "id": "D",
+          "text": "2 acidentes"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A armadura de La maior tem 3 acidentes."
+    },
+    {
+      "id": "tonalities_020",
+      "prompt": "Qual tonalidade usa a armadura descrita como 'Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido'?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Reconhecimento"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol maior"
+        },
+        {
+          "id": "B",
+          "text": "Do maior"
+        },
+        {
+          "id": "C",
+          "text": "Re maior"
+        },
+        {
+          "id": "D",
+          "text": "La maior"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A descricao 'Tres sustenidos: Fa sustenido, Do sustenido e Sol sustenido' corresponde a tonalidade de La maior."
+    },
+    {
+      "id": "tonalities_021",
+      "prompt": "Qual armadura de clave corresponde a tonalidade de Fa maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Um bemol: Si bemol"
+        },
+        {
+          "id": "B",
+          "text": "Nenhum acidente na armadura"
+        },
+        {
+          "id": "C",
+          "text": "Um sustenido: Fa sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Dois sustenidos: Fa sustenido e Do sustenido"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A tonalidade de Fa maior usa a armadura: Um bemol: Si bemol."
+    },
+    {
+      "id": "tonalities_022",
+      "prompt": "Qual e a relativa menor de Fa maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Relativas"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La menor"
+        },
+        {
+          "id": "B",
+          "text": "Re menor"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Si menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A relativa menor de Fa maior e Re menor."
+    },
+    {
+      "id": "tonalities_023",
+      "prompt": "Quais notas aparecem alteradas na armadura de Fa maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Nenhuma"
+        },
+        {
+          "id": "C",
+          "text": "Si bemol"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido e Do sustenido"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Na armadura de Fa maior, aparecem: Si bemol."
+    },
+    {
+      "id": "tonalities_024",
+      "prompt": "Quantos acidentes ha na armadura de Fa maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "2 acidentes"
+        },
+        {
+          "id": "B",
+          "text": "0 acidentes"
+        },
+        {
+          "id": "C",
+          "text": "1 acidente"
+        },
+        {
+          "id": "D",
+          "text": "1 acidente"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A armadura de Fa maior tem 1 acidente."
+    },
+    {
+      "id": "tonalities_025",
+      "prompt": "Qual tonalidade usa a armadura descrita como 'Um bemol: Si bemol'?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Reconhecimento"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa maior"
+        },
+        {
+          "id": "B",
+          "text": "Do maior"
+        },
+        {
+          "id": "C",
+          "text": "Sol maior"
+        },
+        {
+          "id": "D",
+          "text": "Re maior"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A descricao 'Um bemol: Si bemol' corresponde a tonalidade de Fa maior."
+    },
+    {
+      "id": "tonalities_026",
+      "prompt": "Qual armadura de clave corresponde a tonalidade de Si bemol maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Si bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Um sustenido: Fa sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Dois bemois: Si bemol e Mi bemol"
+        },
+        {
+          "id": "C",
+          "text": "Nenhum acidente na armadura"
+        },
+        {
+          "id": "D",
+          "text": "Dois sustenidos: Fa sustenido e Do sustenido"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A tonalidade de Si bemol maior usa a armadura: Dois bemois: Si bemol e Mi bemol."
+    },
+    {
+      "id": "tonalities_027",
+      "prompt": "Qual e a relativa menor de Si bemol maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Si bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Relativas"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si menor"
+        },
+        {
+          "id": "B",
+          "text": "La menor"
+        },
+        {
+          "id": "C",
+          "text": "Sol menor"
+        },
+        {
+          "id": "D",
+          "text": "Mi menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A relativa menor de Si bemol maior e Sol menor."
+    },
+    {
+      "id": "tonalities_028",
+      "prompt": "Quais notas aparecem alteradas na armadura de Si bemol maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Si bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Nenhuma"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido e Do sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Si bemol e Mi bemol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Na armadura de Si bemol maior, aparecem: Si bemol e Mi bemol."
+    },
+    {
+      "id": "tonalities_029",
+      "prompt": "Quantos acidentes ha na armadura de Si bemol maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Si bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "2 acidentes"
+        },
+        {
+          "id": "B",
+          "text": "0 acidentes"
+        },
+        {
+          "id": "C",
+          "text": "1 acidente"
+        },
+        {
+          "id": "D",
+          "text": "2 acidentes"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A armadura de Si bemol maior tem 2 acidentes."
+    },
+    {
+      "id": "tonalities_030",
+      "prompt": "Qual tonalidade usa a armadura descrita como 'Dois bemois: Si bemol e Mi bemol'?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Si bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Reconhecimento"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re maior"
+        },
+        {
+          "id": "B",
+          "text": "Si bemol maior"
+        },
+        {
+          "id": "C",
+          "text": "Sol maior"
+        },
+        {
+          "id": "D",
+          "text": "Do maior"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A descricao 'Dois bemois: Si bemol e Mi bemol' corresponde a tonalidade de Si bemol maior."
+    },
+    {
+      "id": "tonalities_031",
+      "prompt": "Qual armadura de clave corresponde a tonalidade de Mi bemol maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Mi bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Nenhum acidente na armadura"
+        },
+        {
+          "id": "B",
+          "text": "Um sustenido: Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Tres bemois: Si bemol, Mi bemol e La bemol"
+        },
+        {
+          "id": "D",
+          "text": "Dois sustenidos: Fa sustenido e Do sustenido"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A tonalidade de Mi bemol maior usa a armadura: Tres bemois: Si bemol, Mi bemol e La bemol."
+    },
+    {
+      "id": "tonalities_032",
+      "prompt": "Qual e a relativa menor de Mi bemol maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Mi bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Relativas"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi menor"
+        },
+        {
+          "id": "B",
+          "text": "La menor"
+        },
+        {
+          "id": "C",
+          "text": "Si menor"
+        },
+        {
+          "id": "D",
+          "text": "Do menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A relativa menor de Mi bemol maior e Do menor."
+    },
+    {
+      "id": "tonalities_033",
+      "prompt": "Quais notas aparecem alteradas na armadura de Mi bemol maior?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Mi bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si bemol, Mi bemol e La bemol"
+        },
+        {
+          "id": "B",
+          "text": "Nenhuma"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido e Do sustenido"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Na armadura de Mi bemol maior, aparecem: Si bemol, Mi bemol e La bemol."
+    },
+    {
+      "id": "tonalities_034",
+      "prompt": "Quantos acidentes ha na armadura de Mi bemol maior?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Mi bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Armaduras"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "0 acidentes"
+        },
+        {
+          "id": "B",
+          "text": "3 acidentes"
+        },
+        {
+          "id": "C",
+          "text": "1 acidente"
+        },
+        {
+          "id": "D",
+          "text": "2 acidentes"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A armadura de Mi bemol maior tem 3 acidentes."
+    },
+    {
+      "id": "tonalities_035",
+      "prompt": "Qual tonalidade usa a armadura descrita como 'Tres bemois: Si bemol, Mi bemol e La bemol'?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "KEY_SIGNATURE",
+      "tonality": "Mi bemol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Tonalidades",
+        "Reconhecimento"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol maior"
+        },
+        {
+          "id": "B",
+          "text": "Do maior"
+        },
+        {
+          "id": "C",
+          "text": "Mi bemol maior"
+        },
+        {
+          "id": "D",
+          "text": "Re maior"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A descricao 'Tres bemois: Si bemol, Mi bemol e La bemol' corresponde a tonalidade de Mi bemol maior."
+    }
+  ]
 }

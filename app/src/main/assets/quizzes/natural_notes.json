@@ -1,1164 +1,1164 @@
 {
-    "topic":  {
-                  "id":  "natural-notes",
-                  "title":  "Notas naturais",
-                  "description":  "Reconhecimento das sete notas naturais do sistema ocidental."
-              },
-    "questions":  [
-                      {
-                          "id":  "natural_notes_001",
-                          "prompt":  "Qual nota natural vem logo apos Do em ordem ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, apos Do vem Re."
-                      },
-                      {
-                          "id":  "natural_notes_002",
-                          "prompt":  "Qual nota natural vem imediatamente antes de Do?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, antes de Do vem Si."
-                      },
-                      {
-                          "id":  "natural_notes_003",
-                          "prompt":  "Qual nota natural aparece duas posicoes apos Do na sequencia ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Contando duas posicoes a frente de Do, chegamos a Mi."
-                      },
-                      {
-                          "id":  "natural_notes_004",
-                          "prompt":  "Qual conjunto mostra Do entre suas notas naturais vizinhas imediatas?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si, Do, Re"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do, Mi, Si"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re, Si, Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi, Do, Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "As vizinhas naturais imediatas de Do sao Si e Re."
-                      },
-                      {
-                          "id":  "natural_notes_005",
-                          "prompt":  "Qual das opcoes abaixo representa uma nota natural?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas naturais nao trazem sustenido nem bemol em seu nome."
-                      },
-                      {
-                          "id":  "natural_notes_006",
-                          "prompt":  "Qual nota natural vem logo apos Re em ordem ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, apos Re vem Mi."
-                      },
-                      {
-                          "id":  "natural_notes_007",
-                          "prompt":  "Qual nota natural vem imediatamente antes de Re?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, antes de Re vem Do."
-                      },
-                      {
-                          "id":  "natural_notes_008",
-                          "prompt":  "Qual nota natural aparece duas posicoes apos Re na sequencia ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Contando duas posicoes a frente de Re, chegamos a Fa."
-                      },
-                      {
-                          "id":  "natural_notes_009",
-                          "prompt":  "Qual conjunto mostra Re entre suas notas naturais vizinhas imediatas?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do, Re, Mi"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re, Fa, Do"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi, Do, Re"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa, Re, Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "As vizinhas naturais imediatas de Re sao Do e Mi."
-                      },
-                      {
-                          "id":  "natural_notes_010",
-                          "prompt":  "Qual das opcoes abaixo representa uma nota natural?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas naturais nao trazem sustenido nem bemol em seu nome."
-                      },
-                      {
-                          "id":  "natural_notes_011",
-                          "prompt":  "Qual nota natural vem logo apos Mi em ordem ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, apos Mi vem Fa."
-                      },
-                      {
-                          "id":  "natural_notes_012",
-                          "prompt":  "Qual nota natural vem imediatamente antes de Mi?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, antes de Mi vem Re."
-                      },
-                      {
-                          "id":  "natural_notes_013",
-                          "prompt":  "Qual nota natural aparece duas posicoes apos Mi na sequencia ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Contando duas posicoes a frente de Mi, chegamos a Sol."
-                      },
-                      {
-                          "id":  "natural_notes_014",
-                          "prompt":  "Qual conjunto mostra Mi entre suas notas naturais vizinhas imediatas?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re, Mi, Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi, Sol, Re"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa, Re, Mi"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol, Mi, Re"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "As vizinhas naturais imediatas de Mi sao Re e Fa."
-                      },
-                      {
-                          "id":  "natural_notes_015",
-                          "prompt":  "Qual das opcoes abaixo representa uma nota natural?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas naturais nao trazem sustenido nem bemol em seu nome."
-                      },
-                      {
-                          "id":  "natural_notes_016",
-                          "prompt":  "Qual nota natural vem logo apos Fa em ordem ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, apos Fa vem Sol."
-                      },
-                      {
-                          "id":  "natural_notes_017",
-                          "prompt":  "Qual nota natural vem imediatamente antes de Fa?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, antes de Fa vem Mi."
-                      },
-                      {
-                          "id":  "natural_notes_018",
-                          "prompt":  "Qual nota natural aparece duas posicoes apos Fa na sequencia ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Contando duas posicoes a frente de Fa, chegamos a La."
-                      },
-                      {
-                          "id":  "natural_notes_019",
-                          "prompt":  "Qual conjunto mostra Fa entre suas notas naturais vizinhas imediatas?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi, Fa, Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa, La, Mi"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol, Mi, Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La, Fa, Mi"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "As vizinhas naturais imediatas de Fa sao Mi e Sol."
-                      },
-                      {
-                          "id":  "natural_notes_020",
-                          "prompt":  "Qual das opcoes abaixo representa uma nota natural?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas naturais nao trazem sustenido nem bemol em seu nome."
-                      },
-                      {
-                          "id":  "natural_notes_021",
-                          "prompt":  "Qual nota natural vem logo apos Sol em ordem ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, apos Sol vem La."
-                      },
-                      {
-                          "id":  "natural_notes_022",
-                          "prompt":  "Qual nota natural vem imediatamente antes de Sol?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, antes de Sol vem Fa."
-                      },
-                      {
-                          "id":  "natural_notes_023",
-                          "prompt":  "Qual nota natural aparece duas posicoes apos Sol na sequencia ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Contando duas posicoes a frente de Sol, chegamos a Si."
-                      },
-                      {
-                          "id":  "natural_notes_024",
-                          "prompt":  "Qual conjunto mostra Sol entre suas notas naturais vizinhas imediatas?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa, Sol, La"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol, Si, Fa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La, Fa, Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si, Sol, Fa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "As vizinhas naturais imediatas de Sol sao Fa e La."
-                      },
-                      {
-                          "id":  "natural_notes_025",
-                          "prompt":  "Qual das opcoes abaixo representa uma nota natural?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas naturais nao trazem sustenido nem bemol em seu nome."
-                      },
-                      {
-                          "id":  "natural_notes_026",
-                          "prompt":  "Qual nota natural vem logo apos La em ordem ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, apos La vem Si."
-                      },
-                      {
-                          "id":  "natural_notes_027",
-                          "prompt":  "Qual nota natural vem imediatamente antes de La?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, antes de La vem Sol."
-                      },
-                      {
-                          "id":  "natural_notes_028",
-                          "prompt":  "Qual nota natural aparece duas posicoes apos La na sequencia ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Contando duas posicoes a frente de La, chegamos a Do."
-                      },
-                      {
-                          "id":  "natural_notes_029",
-                          "prompt":  "Qual conjunto mostra La entre suas notas naturais vizinhas imediatas?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol, La, Si"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La, Do, Sol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si, Sol, La"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do, La, Sol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "As vizinhas naturais imediatas de La sao Sol e Si."
-                      },
-                      {
-                          "id":  "natural_notes_030",
-                          "prompt":  "Qual das opcoes abaixo representa uma nota natural?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas naturais nao trazem sustenido nem bemol em seu nome."
-                      },
-                      {
-                          "id":  "natural_notes_031",
-                          "prompt":  "Qual nota natural vem logo apos Si em ordem ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, apos Si vem Do."
-                      },
-                      {
-                          "id":  "natural_notes_032",
-                          "prompt":  "Qual nota natural vem imediatamente antes de Si?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Na sequencia das notas naturais, antes de Si vem La."
-                      },
-                      {
-                          "id":  "natural_notes_033",
-                          "prompt":  "Qual nota natural aparece duas posicoes apos Si na sequencia ascendente?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Contando duas posicoes a frente de Si, chegamos a Re."
-                      },
-                      {
-                          "id":  "natural_notes_034",
-                          "prompt":  "Qual conjunto mostra Si entre suas notas naturais vizinhas imediatas?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La, Si, Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si, Re, La"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do, La, Si"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re, Si, La"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "As vizinhas naturais imediatas de Si sao La e Do."
-                      },
-                      {
-                          "id":  "natural_notes_035",
-                          "prompt":  "Qual das opcoes abaixo representa uma nota natural?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "NOTE_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas naturais nao trazem sustenido nem bemol em seu nome."
-                      }
-                  ]
+  "topic": {
+    "id": "natural-notes",
+    "title": "Notas naturais",
+    "description": "Reconhecimento das sete notas naturais do sistema ocidental."
+  },
+  "questions": [
+    {
+      "id": "natural_notes_001",
+      "prompt": "Qual nota natural vem logo apos Do em ordem ascendente?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re"
+        },
+        {
+          "id": "B",
+          "text": "Si"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "Fa"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Na sequencia das notas naturais, apos Do vem Re."
+    },
+    {
+      "id": "natural_notes_002",
+      "prompt": "Qual nota natural vem imediatamente antes de Do?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi"
+        },
+        {
+          "id": "B",
+          "text": "Si"
+        },
+        {
+          "id": "C",
+          "text": "Re"
+        },
+        {
+          "id": "D",
+          "text": "Fa"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Na sequencia das notas naturais, antes de Do vem Si."
+    },
+    {
+      "id": "natural_notes_003",
+      "prompt": "Qual nota natural aparece duas posicoes apos Do na sequencia ascendente?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa"
+        },
+        {
+          "id": "B",
+          "text": "Re"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "Si"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Contando duas posicoes a frente de Do, chegamos a Mi."
+    },
+    {
+      "id": "natural_notes_004",
+      "prompt": "Qual conjunto mostra Do entre suas notas naturais vizinhas imediatas?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do, Mi, Si"
+        },
+        {
+          "id": "B",
+          "text": "Mi, Do, Si"
+        },
+        {
+          "id": "C",
+          "text": "Re, Si, Do"
+        },
+        {
+          "id": "D",
+          "text": "Si, Do, Re"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "As vizinhas naturais imediatas de Do sao Si e Re."
+    },
+    {
+      "id": "natural_notes_005",
+      "prompt": "Qual das opcoes abaixo representa uma nota natural?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Do bemol"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Notas naturais nao trazem sustenido nem bemol em seu nome."
+    },
+    {
+      "id": "natural_notes_006",
+      "prompt": "Qual nota natural vem logo apos Re em ordem ascendente?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol"
+        },
+        {
+          "id": "B",
+          "text": "Mi"
+        },
+        {
+          "id": "C",
+          "text": "Fa"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Na sequencia das notas naturais, apos Re vem Mi."
+    },
+    {
+      "id": "natural_notes_007",
+      "prompt": "Qual nota natural vem imediatamente antes de Re?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi"
+        },
+        {
+          "id": "B",
+          "text": "Fa"
+        },
+        {
+          "id": "C",
+          "text": "Do"
+        },
+        {
+          "id": "D",
+          "text": "Sol"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Na sequencia das notas naturais, antes de Re vem Do."
+    },
+    {
+      "id": "natural_notes_008",
+      "prompt": "Qual nota natural aparece duas posicoes apos Re na sequencia ascendente?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "Mi"
+        },
+        {
+          "id": "C",
+          "text": "Sol"
+        },
+        {
+          "id": "D",
+          "text": "Fa"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Contando duas posicoes a frente de Re, chegamos a Fa."
+    },
+    {
+      "id": "natural_notes_009",
+      "prompt": "Qual conjunto mostra Re entre suas notas naturais vizinhas imediatas?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do, Re, Mi"
+        },
+        {
+          "id": "B",
+          "text": "Re, Fa, Do"
+        },
+        {
+          "id": "C",
+          "text": "Mi, Do, Re"
+        },
+        {
+          "id": "D",
+          "text": "Fa, Re, Do"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "As vizinhas naturais imediatas de Re sao Do e Mi."
+    },
+    {
+      "id": "natural_notes_010",
+      "prompt": "Qual das opcoes abaixo representa uma nota natural?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Re"
+        },
+        {
+          "id": "C",
+          "text": "Re bemol"
+        },
+        {
+          "id": "D",
+          "text": "Sol sustenido"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Notas naturais nao trazem sustenido nem bemol em seu nome."
+    },
+    {
+      "id": "natural_notes_011",
+      "prompt": "Qual nota natural vem logo apos Mi em ordem ascendente?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol"
+        },
+        {
+          "id": "B",
+          "text": "Re"
+        },
+        {
+          "id": "C",
+          "text": "Fa"
+        },
+        {
+          "id": "D",
+          "text": "La"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Na sequencia das notas naturais, apos Mi vem Fa."
+    },
+    {
+      "id": "natural_notes_012",
+      "prompt": "Qual nota natural vem imediatamente antes de Mi?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La"
+        },
+        {
+          "id": "B",
+          "text": "Fa"
+        },
+        {
+          "id": "C",
+          "text": "Sol"
+        },
+        {
+          "id": "D",
+          "text": "Re"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Na sequencia das notas naturais, antes de Mi vem Re."
+    },
+    {
+      "id": "natural_notes_013",
+      "prompt": "Qual nota natural aparece duas posicoes apos Mi na sequencia ascendente?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol"
+        },
+        {
+          "id": "B",
+          "text": "Fa"
+        },
+        {
+          "id": "C",
+          "text": "Re"
+        },
+        {
+          "id": "D",
+          "text": "La"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Contando duas posicoes a frente de Mi, chegamos a Sol."
+    },
+    {
+      "id": "natural_notes_014",
+      "prompt": "Qual conjunto mostra Mi entre suas notas naturais vizinhas imediatas?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa, Re, Mi"
+        },
+        {
+          "id": "B",
+          "text": "Re, Mi, Fa"
+        },
+        {
+          "id": "C",
+          "text": "Mi, Sol, Re"
+        },
+        {
+          "id": "D",
+          "text": "Sol, Mi, Re"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "As vizinhas naturais imediatas de Mi sao Re e Fa."
+    },
+    {
+      "id": "natural_notes_015",
+      "prompt": "Qual das opcoes abaixo representa uma nota natural?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Mi sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "Mi bemol"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Notas naturais nao trazem sustenido nem bemol em seu nome."
+    },
+    {
+      "id": "natural_notes_016",
+      "prompt": "Qual nota natural vem logo apos Fa em ordem ascendente?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi"
+        },
+        {
+          "id": "B",
+          "text": "Si"
+        },
+        {
+          "id": "C",
+          "text": "La"
+        },
+        {
+          "id": "D",
+          "text": "Sol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Na sequencia das notas naturais, apos Fa vem Sol."
+    },
+    {
+      "id": "natural_notes_017",
+      "prompt": "Qual nota natural vem imediatamente antes de Fa?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi"
+        },
+        {
+          "id": "B",
+          "text": "Sol"
+        },
+        {
+          "id": "C",
+          "text": "La"
+        },
+        {
+          "id": "D",
+          "text": "Si"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Na sequencia das notas naturais, antes de Fa vem Mi."
+    },
+    {
+      "id": "natural_notes_018",
+      "prompt": "Qual nota natural aparece duas posicoes apos Fa na sequencia ascendente?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si"
+        },
+        {
+          "id": "B",
+          "text": "La"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "Sol"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Contando duas posicoes a frente de Fa, chegamos a La."
+    },
+    {
+      "id": "natural_notes_019",
+      "prompt": "Qual conjunto mostra Fa entre suas notas naturais vizinhas imediatas?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa, La, Mi"
+        },
+        {
+          "id": "B",
+          "text": "Sol, Mi, Fa"
+        },
+        {
+          "id": "C",
+          "text": "Mi, Fa, Sol"
+        },
+        {
+          "id": "D",
+          "text": "La, Fa, Mi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "As vizinhas naturais imediatas de Fa sao Mi e Sol."
+    },
+    {
+      "id": "natural_notes_020",
+      "prompt": "Qual das opcoes abaixo representa uma nota natural?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa bemol"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Si sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Fa"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Notas naturais nao trazem sustenido nem bemol em seu nome."
+    },
+    {
+      "id": "natural_notes_021",
+      "prompt": "Qual nota natural vem logo apos Sol em ordem ascendente?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La"
+        },
+        {
+          "id": "B",
+          "text": "Fa"
+        },
+        {
+          "id": "C",
+          "text": "Si"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Na sequencia das notas naturais, apos Sol vem La."
+    },
+    {
+      "id": "natural_notes_022",
+      "prompt": "Qual nota natural vem imediatamente antes de Sol?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La"
+        },
+        {
+          "id": "B",
+          "text": "Fa"
+        },
+        {
+          "id": "C",
+          "text": "Si"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Na sequencia das notas naturais, antes de Sol vem Fa."
+    },
+    {
+      "id": "natural_notes_023",
+      "prompt": "Qual nota natural aparece duas posicoes apos Sol na sequencia ascendente?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa"
+        },
+        {
+          "id": "B",
+          "text": "La"
+        },
+        {
+          "id": "C",
+          "text": "Si"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Contando duas posicoes a frente de Sol, chegamos a Si."
+    },
+    {
+      "id": "natural_notes_024",
+      "prompt": "Qual conjunto mostra Sol entre suas notas naturais vizinhas imediatas?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si, Sol, Fa"
+        },
+        {
+          "id": "B",
+          "text": "Sol, Si, Fa"
+        },
+        {
+          "id": "C",
+          "text": "La, Fa, Sol"
+        },
+        {
+          "id": "D",
+          "text": "Fa, Sol, La"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "As vizinhas naturais imediatas de Sol sao Fa e La."
+    },
+    {
+      "id": "natural_notes_025",
+      "prompt": "Qual das opcoes abaixo representa uma nota natural?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol"
+        },
+        {
+          "id": "B",
+          "text": "Sol sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Sol bemol"
+        },
+        {
+          "id": "D",
+          "text": "Do sustenido"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Notas naturais nao trazem sustenido nem bemol em seu nome."
+    },
+    {
+      "id": "natural_notes_026",
+      "prompt": "Qual nota natural vem logo apos La em ordem ascendente?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "Si"
+        },
+        {
+          "id": "C",
+          "text": "Sol"
+        },
+        {
+          "id": "D",
+          "text": "Re"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Na sequencia das notas naturais, apos La vem Si."
+    },
+    {
+      "id": "natural_notes_027",
+      "prompt": "Qual nota natural vem imediatamente antes de La?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re"
+        },
+        {
+          "id": "B",
+          "text": "Si"
+        },
+        {
+          "id": "C",
+          "text": "Sol"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Na sequencia das notas naturais, antes de La vem Sol."
+    },
+    {
+      "id": "natural_notes_028",
+      "prompt": "Qual nota natural aparece duas posicoes apos La na sequencia ascendente?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si"
+        },
+        {
+          "id": "B",
+          "text": "Re"
+        },
+        {
+          "id": "C",
+          "text": "Sol"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Contando duas posicoes a frente de La, chegamos a Do."
+    },
+    {
+      "id": "natural_notes_029",
+      "prompt": "Qual conjunto mostra La entre suas notas naturais vizinhas imediatas?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol, La, Si"
+        },
+        {
+          "id": "B",
+          "text": "La, Do, Sol"
+        },
+        {
+          "id": "C",
+          "text": "Si, Sol, La"
+        },
+        {
+          "id": "D",
+          "text": "Do, La, Sol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "As vizinhas naturais imediatas de La sao Sol e Si."
+    },
+    {
+      "id": "natural_notes_030",
+      "prompt": "Qual das opcoes abaixo representa uma nota natural?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "B",
+          "text": "La"
+        },
+        {
+          "id": "C",
+          "text": "La bemol"
+        },
+        {
+          "id": "D",
+          "text": "La sustenido"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Notas naturais nao trazem sustenido nem bemol em seu nome."
+    },
+    {
+      "id": "natural_notes_031",
+      "prompt": "Qual nota natural vem logo apos Si em ordem ascendente?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La"
+        },
+        {
+          "id": "B",
+          "text": "Re"
+        },
+        {
+          "id": "C",
+          "text": "Do"
+        },
+        {
+          "id": "D",
+          "text": "Mi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Na sequencia das notas naturais, apos Si vem Do."
+    },
+    {
+      "id": "natural_notes_032",
+      "prompt": "Qual nota natural vem imediatamente antes de Si?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re"
+        },
+        {
+          "id": "B",
+          "text": "Do"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "La"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Na sequencia das notas naturais, antes de Si vem La."
+    },
+    {
+      "id": "natural_notes_033",
+      "prompt": "Qual nota natural aparece duas posicoes apos Si na sequencia ascendente?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re"
+        },
+        {
+          "id": "B",
+          "text": "Do"
+        },
+        {
+          "id": "C",
+          "text": "La"
+        },
+        {
+          "id": "D",
+          "text": "Mi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Contando duas posicoes a frente de Si, chegamos a Re."
+    },
+    {
+      "id": "natural_notes_034",
+      "prompt": "Qual conjunto mostra Si entre suas notas naturais vizinhas imediatas?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si, Re, La"
+        },
+        {
+          "id": "B",
+          "text": "La, Si, Do"
+        },
+        {
+          "id": "C",
+          "text": "Do, La, Si"
+        },
+        {
+          "id": "D",
+          "text": "Re, Si, La"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "As vizinhas naturais imediatas de Si sao La e Do."
+    },
+    {
+      "id": "natural_notes_035",
+      "prompt": "Qual das opcoes abaixo representa uma nota natural?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "NOTE_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si bemol"
+        },
+        {
+          "id": "B",
+          "text": "Si sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Si"
+        },
+        {
+          "id": "D",
+          "text": "Mi sustenido"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Notas naturais nao trazem sustenido nem bemol em seu nome."
+    }
+  ]
 }

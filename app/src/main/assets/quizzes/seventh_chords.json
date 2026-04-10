@@ -1,1164 +1,1164 @@
 {
-    "topic":  {
-                  "id":  "seventh-chords",
-                  "title":  "Acordes com setima",
-                  "description":  "Acordes formados por tetrade e a adicao da setima."
-              },
-    "questions":  [
-                      {
-                          "id":  "seventh_chords_001",
-                          "prompt":  "Quais notas formam o acorde de Domaj7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do, Mi, Sol, Si"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do, Mi, Sol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do, Mi bemol, Sol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do, Mi bemol, Sol bemol, Si bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde maj7 tem terca maior, quinta justa e setima maior."
-                      },
-                      {
-                          "id":  "seventh_chords_002",
-                          "prompt":  "Quais notas formam o acorde de Do7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do, Mi, Sol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do, Mi, Sol, Si"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do, Mi bemol, Sol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do, Mi bemol, Sol bemol, Si bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde dominante com setima usa terca maior e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_003",
-                          "prompt":  "Quais notas formam o acorde de Dom7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do, Mi bemol, Sol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do, Mi, Sol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do, Mi, Sol, Si"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do, Mi bemol, Sol bemol, Si bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7 combina terca menor com setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_004",
-                          "prompt":  "Quais notas formam o acorde de Dom7(b5)?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do, Mi bemol, Sol bemol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do, Mi bemol, Sol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do, Mi, Sol, Si bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do, Mi, Sol, Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_005",
-                          "prompt":  "No acorde de Do7, qual nota exerce a funcao de setima?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Em Do7, a setima e a nota Si bemol."
-                      },
-                      {
-                          "id":  "seventh_chords_006",
-                          "prompt":  "O conjunto Do, Mi, Sol, Si corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Domaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Dom7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Dom7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse conjunto contem terca maior e setima maior, formando Domaj7."
-                      },
-                      {
-                          "id":  "seventh_chords_007",
-                          "prompt":  "O conjunto Do, Mi bemol, Sol, Si bemol corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Domaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Dom7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Dom7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "C",
-                          "explanation":  "Esse conjunto contem terca menor e setima menor, formando Dom7."
-                      },
-                      {
-                          "id":  "seventh_chords_008",
-                          "prompt":  "Quais notas formam o acorde de Remaj7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re, Fa sustenido, La, Do sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re, Fa sustenido, La, Do"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re, Fa, La, Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re, Fa, La bemol, Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde maj7 tem terca maior, quinta justa e setima maior."
-                      },
-                      {
-                          "id":  "seventh_chords_009",
-                          "prompt":  "Quais notas formam o acorde de Re7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re, Fa sustenido, La, Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re, Fa sustenido, La, Do sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re, Fa, La, Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re, Fa, La bemol, Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde dominante com setima usa terca maior e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_010",
-                          "prompt":  "Quais notas formam o acorde de Rem7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re, Fa, La, Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re, Fa sustenido, La, Do"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re, Fa sustenido, La, Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re, Fa, La bemol, Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7 combina terca menor com setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_011",
-                          "prompt":  "Quais notas formam o acorde de Rem7(b5)?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re, Fa, La bemol, Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re, Fa, La, Do"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re, Fa sustenido, La, Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re, Fa sustenido, La, Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_012",
-                          "prompt":  "No acorde de Re7, qual nota exerce a funcao de setima?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Em Re7, a setima e a nota Do."
-                      },
-                      {
-                          "id":  "seventh_chords_013",
-                          "prompt":  "O conjunto Re, Fa sustenido, La, Do sustenido corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Remaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Rem7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Rem7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse conjunto contem terca maior e setima maior, formando Remaj7."
-                      },
-                      {
-                          "id":  "seventh_chords_014",
-                          "prompt":  "O conjunto Re, Fa, La, Do corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Remaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Rem7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Rem7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "C",
-                          "explanation":  "Esse conjunto contem terca menor e setima menor, formando Rem7."
-                      },
-                      {
-                          "id":  "seventh_chords_015",
-                          "prompt":  "Quais notas formam o acorde de Famaj7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa, La, Do, Mi"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa, La, Do, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa, La bemol, Do, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa, La bemol, Do bemol, Mi bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde maj7 tem terca maior, quinta justa e setima maior."
-                      },
-                      {
-                          "id":  "seventh_chords_016",
-                          "prompt":  "Quais notas formam o acorde de Fa7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa, La, Do, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa, La, Do, Mi"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa, La bemol, Do, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa, La bemol, Do bemol, Mi bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde dominante com setima usa terca maior e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_017",
-                          "prompt":  "Quais notas formam o acorde de Fam7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa, La bemol, Do, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa, La, Do, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa, La, Do, Mi"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa, La bemol, Do bemol, Mi bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7 combina terca menor com setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_018",
-                          "prompt":  "Quais notas formam o acorde de Fam7(b5)?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa, La bemol, Do bemol, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa, La bemol, Do, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa, La, Do, Mi bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa, La, Do, Mi"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_019",
-                          "prompt":  "No acorde de Fa7, qual nota exerce a funcao de setima?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Em Fa7, a setima e a nota Mi bemol."
-                      },
-                      {
-                          "id":  "seventh_chords_020",
-                          "prompt":  "O conjunto Fa, La, Do, Mi corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Famaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fam7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fam7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse conjunto contem terca maior e setima maior, formando Famaj7."
-                      },
-                      {
-                          "id":  "seventh_chords_021",
-                          "prompt":  "O conjunto Fa, La bemol, Do, Mi bemol corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Famaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fam7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fam7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "C",
-                          "explanation":  "Esse conjunto contem terca menor e setima menor, formando Fam7."
-                      },
-                      {
-                          "id":  "seventh_chords_022",
-                          "prompt":  "Quais notas formam o acorde de Solmaj7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol, Si, Re, Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol, Si, Re, Fa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol, Si bemol, Re, Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol, Si bemol, Re bemol, Fa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde maj7 tem terca maior, quinta justa e setima maior."
-                      },
-                      {
-                          "id":  "seventh_chords_023",
-                          "prompt":  "Quais notas formam o acorde de Sol7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol, Si, Re, Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol, Si, Re, Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol, Si bemol, Re, Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol, Si bemol, Re bemol, Fa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde dominante com setima usa terca maior e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_024",
-                          "prompt":  "Quais notas formam o acorde de Solm7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol, Si bemol, Re, Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol, Si, Re, Fa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol, Si, Re, Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol, Si bemol, Re bemol, Fa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7 combina terca menor com setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_025",
-                          "prompt":  "Quais notas formam o acorde de Solm7(b5)?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol, Si bemol, Re bemol, Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol, Si bemol, Re, Fa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol, Si, Re, Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol, Si, Re, Fa sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_026",
-                          "prompt":  "No acorde de Sol7, qual nota exerce a funcao de setima?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Em Sol7, a setima e a nota Fa."
-                      },
-                      {
-                          "id":  "seventh_chords_027",
-                          "prompt":  "O conjunto Sol, Si, Re, Fa sustenido corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Solmaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Solm7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Solm7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse conjunto contem terca maior e setima maior, formando Solmaj7."
-                      },
-                      {
-                          "id":  "seventh_chords_028",
-                          "prompt":  "O conjunto Sol, Si bemol, Re, Fa corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Solmaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Solm7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Solm7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "C",
-                          "explanation":  "Esse conjunto contem terca menor e setima menor, formando Solm7."
-                      },
-                      {
-                          "id":  "seventh_chords_029",
-                          "prompt":  "Quais notas formam o acorde de Lamaj7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La, Do sustenido, Mi, Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La, Do sustenido, Mi, Sol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La, Do, Mi, Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La, Do, Mi bemol, Sol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde maj7 tem terca maior, quinta justa e setima maior."
-                      },
-                      {
-                          "id":  "seventh_chords_030",
-                          "prompt":  "Quais notas formam o acorde de La7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La, Do sustenido, Mi, Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La, Do sustenido, Mi, Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La, Do, Mi, Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La, Do, Mi bemol, Sol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde dominante com setima usa terca maior e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_031",
-                          "prompt":  "Quais notas formam o acorde de Lam7?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La, Do, Mi, Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La, Do sustenido, Mi, Sol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La, Do sustenido, Mi, Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La, Do, Mi bemol, Sol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7 combina terca menor com setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_032",
-                          "prompt":  "Quais notas formam o acorde de Lam7(b5)?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La, Do, Mi bemol, Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La, Do, Mi, Sol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La, Do sustenido, Mi, Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La, Do sustenido, Mi, Sol sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
-                      },
-                      {
-                          "id":  "seventh_chords_033",
-                          "prompt":  "No acorde de La7, qual nota exerce a funcao de setima?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Em La7, a setima e a nota Sol."
-                      },
-                      {
-                          "id":  "seventh_chords_034",
-                          "prompt":  "O conjunto La, Do sustenido, Mi, Sol sustenido corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Lamaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Lam7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Lam7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Esse conjunto contem terca maior e setima maior, formando Lamaj7."
-                      },
-                      {
-                          "id":  "seventh_chords_035",
-                          "prompt":  "O conjunto La, Do, Mi, Sol corresponde a qual acorde?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "CHORD_CONSTRUCTION",
-                          "tonality":  "",
-                          "chordCategory":  "Com setima",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Extensoes"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Lamaj7"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La7"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Lam7"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Lam7(b5)"
-                                          }
-                                      ],
-                          "correctOptionId":  "C",
-                          "explanation":  "Esse conjunto contem terca menor e setima menor, formando Lam7."
-                      }
-                  ]
+  "topic": {
+    "id": "seventh-chords",
+    "title": "Acordes com setima",
+    "description": "Acordes formados por tetrade e a adicao da setima."
+  },
+  "questions": [
+    {
+      "id": "seventh_chords_001",
+      "prompt": "Quais notas formam o acorde de Domaj7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do, Mi, Sol, Si"
+        },
+        {
+          "id": "B",
+          "text": "Do, Mi, Sol, Si bemol"
+        },
+        {
+          "id": "C",
+          "text": "Do, Mi bemol, Sol, Si bemol"
+        },
+        {
+          "id": "D",
+          "text": "Do, Mi bemol, Sol bemol, Si bemol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O acorde maj7 tem terca maior, quinta justa e setima maior."
+    },
+    {
+      "id": "seventh_chords_002",
+      "prompt": "Quais notas formam o acorde de Do7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do, Mi bemol, Sol, Si bemol"
+        },
+        {
+          "id": "B",
+          "text": "Do, Mi, Sol, Si bemol"
+        },
+        {
+          "id": "C",
+          "text": "Do, Mi, Sol, Si"
+        },
+        {
+          "id": "D",
+          "text": "Do, Mi bemol, Sol bemol, Si bemol"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O acorde dominante com setima usa terca maior e setima menor."
+    },
+    {
+      "id": "seventh_chords_003",
+      "prompt": "Quais notas formam o acorde de Dom7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do, Mi bemol, Sol bemol, Si bemol"
+        },
+        {
+          "id": "B",
+          "text": "Do, Mi, Sol, Si bemol"
+        },
+        {
+          "id": "C",
+          "text": "Do, Mi bemol, Sol, Si bemol"
+        },
+        {
+          "id": "D",
+          "text": "Do, Mi, Sol, Si"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O acorde m7 combina terca menor com setima menor."
+    },
+    {
+      "id": "seventh_chords_004",
+      "prompt": "Quais notas formam o acorde de Dom7(b5)?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do, Mi bemol, Sol, Si bemol"
+        },
+        {
+          "id": "B",
+          "text": "Do, Mi, Sol, Si"
+        },
+        {
+          "id": "C",
+          "text": "Do, Mi, Sol, Si bemol"
+        },
+        {
+          "id": "D",
+          "text": "Do, Mi bemol, Sol bemol, Si bemol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
+    },
+    {
+      "id": "seventh_chords_005",
+      "prompt": "No acorde de Do7, qual nota exerce a funcao de setima?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si bemol"
+        },
+        {
+          "id": "B",
+          "text": "Mi"
+        },
+        {
+          "id": "C",
+          "text": "Sol"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Em Do7, a setima e a nota Si bemol."
+    },
+    {
+      "id": "seventh_chords_006",
+      "prompt": "O conjunto Do, Mi, Sol, Si corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Dom7(b5)"
+        },
+        {
+          "id": "B",
+          "text": "Domaj7"
+        },
+        {
+          "id": "C",
+          "text": "Dom7"
+        },
+        {
+          "id": "D",
+          "text": "Do7"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Esse conjunto contem terca maior e setima maior, formando Domaj7."
+    },
+    {
+      "id": "seventh_chords_007",
+      "prompt": "O conjunto Do, Mi bemol, Sol, Si bemol corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Domaj7"
+        },
+        {
+          "id": "B",
+          "text": "Do7"
+        },
+        {
+          "id": "C",
+          "text": "Dom7"
+        },
+        {
+          "id": "D",
+          "text": "Dom7(b5)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Esse conjunto contem terca menor e setima menor, formando Dom7."
+    },
+    {
+      "id": "seventh_chords_008",
+      "prompt": "Quais notas formam o acorde de Remaj7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re, Fa, La, Do"
+        },
+        {
+          "id": "B",
+          "text": "Re, Fa sustenido, La, Do"
+        },
+        {
+          "id": "C",
+          "text": "Re, Fa, La bemol, Do"
+        },
+        {
+          "id": "D",
+          "text": "Re, Fa sustenido, La, Do sustenido"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O acorde maj7 tem terca maior, quinta justa e setima maior."
+    },
+    {
+      "id": "seventh_chords_009",
+      "prompt": "Quais notas formam o acorde de Re7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re, Fa sustenido, La, Do"
+        },
+        {
+          "id": "B",
+          "text": "Re, Fa sustenido, La, Do sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Re, Fa, La, Do"
+        },
+        {
+          "id": "D",
+          "text": "Re, Fa, La bemol, Do"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O acorde dominante com setima usa terca maior e setima menor."
+    },
+    {
+      "id": "seventh_chords_010",
+      "prompt": "Quais notas formam o acorde de Rem7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re, Fa sustenido, La, Do"
+        },
+        {
+          "id": "B",
+          "text": "Re, Fa, La, Do"
+        },
+        {
+          "id": "C",
+          "text": "Re, Fa sustenido, La, Do sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Re, Fa, La bemol, Do"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O acorde m7 combina terca menor com setima menor."
+    },
+    {
+      "id": "seventh_chords_011",
+      "prompt": "Quais notas formam o acorde de Rem7(b5)?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re, Fa sustenido, La, Do"
+        },
+        {
+          "id": "B",
+          "text": "Re, Fa, La, Do"
+        },
+        {
+          "id": "C",
+          "text": "Re, Fa, La bemol, Do"
+        },
+        {
+          "id": "D",
+          "text": "Re, Fa sustenido, La, Do sustenido"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
+    },
+    {
+      "id": "seventh_chords_012",
+      "prompt": "No acorde de Re7, qual nota exerce a funcao de setima?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "La"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Em Re7, a setima e a nota Do."
+    },
+    {
+      "id": "seventh_chords_013",
+      "prompt": "O conjunto Re, Fa sustenido, La, Do sustenido corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Remaj7"
+        },
+        {
+          "id": "B",
+          "text": "Re7"
+        },
+        {
+          "id": "C",
+          "text": "Rem7"
+        },
+        {
+          "id": "D",
+          "text": "Rem7(b5)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Esse conjunto contem terca maior e setima maior, formando Remaj7."
+    },
+    {
+      "id": "seventh_chords_014",
+      "prompt": "O conjunto Re, Fa, La, Do corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Remaj7"
+        },
+        {
+          "id": "B",
+          "text": "Rem7"
+        },
+        {
+          "id": "C",
+          "text": "Re7"
+        },
+        {
+          "id": "D",
+          "text": "Rem7(b5)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Esse conjunto contem terca menor e setima menor, formando Rem7."
+    },
+    {
+      "id": "seventh_chords_015",
+      "prompt": "Quais notas formam o acorde de Famaj7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa, La bemol, Do bemol, Mi bemol"
+        },
+        {
+          "id": "B",
+          "text": "Fa, La, Do, Mi bemol"
+        },
+        {
+          "id": "C",
+          "text": "Fa, La, Do, Mi"
+        },
+        {
+          "id": "D",
+          "text": "Fa, La bemol, Do, Mi bemol"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O acorde maj7 tem terca maior, quinta justa e setima maior."
+    },
+    {
+      "id": "seventh_chords_016",
+      "prompt": "Quais notas formam o acorde de Fa7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa, La, Do, Mi"
+        },
+        {
+          "id": "B",
+          "text": "Fa, La bemol, Do bemol, Mi bemol"
+        },
+        {
+          "id": "C",
+          "text": "Fa, La bemol, Do, Mi bemol"
+        },
+        {
+          "id": "D",
+          "text": "Fa, La, Do, Mi bemol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O acorde dominante com setima usa terca maior e setima menor."
+    },
+    {
+      "id": "seventh_chords_017",
+      "prompt": "Quais notas formam o acorde de Fam7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa, La bemol, Do, Mi bemol"
+        },
+        {
+          "id": "B",
+          "text": "Fa, La, Do, Mi bemol"
+        },
+        {
+          "id": "C",
+          "text": "Fa, La, Do, Mi"
+        },
+        {
+          "id": "D",
+          "text": "Fa, La bemol, Do bemol, Mi bemol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O acorde m7 combina terca menor com setima menor."
+    },
+    {
+      "id": "seventh_chords_018",
+      "prompt": "Quais notas formam o acorde de Fam7(b5)?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa, La, Do, Mi"
+        },
+        {
+          "id": "B",
+          "text": "Fa, La bemol, Do bemol, Mi bemol"
+        },
+        {
+          "id": "C",
+          "text": "Fa, La, Do, Mi bemol"
+        },
+        {
+          "id": "D",
+          "text": "Fa, La bemol, Do, Mi bemol"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
+    },
+    {
+      "id": "seventh_chords_019",
+      "prompt": "No acorde de Fa7, qual nota exerce a funcao de setima?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La"
+        },
+        {
+          "id": "B",
+          "text": "Do"
+        },
+        {
+          "id": "C",
+          "text": "Mi bemol"
+        },
+        {
+          "id": "D",
+          "text": "Fa"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Em Fa7, a setima e a nota Mi bemol."
+    },
+    {
+      "id": "seventh_chords_020",
+      "prompt": "O conjunto Fa, La, Do, Mi corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fam7"
+        },
+        {
+          "id": "B",
+          "text": "Fa7"
+        },
+        {
+          "id": "C",
+          "text": "Fam7(b5)"
+        },
+        {
+          "id": "D",
+          "text": "Famaj7"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Esse conjunto contem terca maior e setima maior, formando Famaj7."
+    },
+    {
+      "id": "seventh_chords_021",
+      "prompt": "O conjunto Fa, La bemol, Do, Mi bemol corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fam7"
+        },
+        {
+          "id": "B",
+          "text": "Fa7"
+        },
+        {
+          "id": "C",
+          "text": "Fam7(b5)"
+        },
+        {
+          "id": "D",
+          "text": "Famaj7"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Esse conjunto contem terca menor e setima menor, formando Fam7."
+    },
+    {
+      "id": "seventh_chords_022",
+      "prompt": "Quais notas formam o acorde de Solmaj7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol, Si, Re, Fa"
+        },
+        {
+          "id": "B",
+          "text": "Sol, Si, Re, Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Sol, Si bemol, Re, Fa"
+        },
+        {
+          "id": "D",
+          "text": "Sol, Si bemol, Re bemol, Fa"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O acorde maj7 tem terca maior, quinta justa e setima maior."
+    },
+    {
+      "id": "seventh_chords_023",
+      "prompt": "Quais notas formam o acorde de Sol7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol, Si bemol, Re, Fa"
+        },
+        {
+          "id": "B",
+          "text": "Sol, Si, Re, Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Sol, Si, Re, Fa"
+        },
+        {
+          "id": "D",
+          "text": "Sol, Si bemol, Re bemol, Fa"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O acorde dominante com setima usa terca maior e setima menor."
+    },
+    {
+      "id": "seventh_chords_024",
+      "prompt": "Quais notas formam o acorde de Solm7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol, Si bemol, Re bemol, Fa"
+        },
+        {
+          "id": "B",
+          "text": "Sol, Si, Re, Fa"
+        },
+        {
+          "id": "C",
+          "text": "Sol, Si, Re, Fa sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Sol, Si bemol, Re, Fa"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O acorde m7 combina terca menor com setima menor."
+    },
+    {
+      "id": "seventh_chords_025",
+      "prompt": "Quais notas formam o acorde de Solm7(b5)?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol, Si bemol, Re bemol, Fa"
+        },
+        {
+          "id": "B",
+          "text": "Sol, Si bemol, Re, Fa"
+        },
+        {
+          "id": "C",
+          "text": "Sol, Si, Re, Fa"
+        },
+        {
+          "id": "D",
+          "text": "Sol, Si, Re, Fa sustenido"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
+    },
+    {
+      "id": "seventh_chords_026",
+      "prompt": "No acorde de Sol7, qual nota exerce a funcao de setima?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re"
+        },
+        {
+          "id": "B",
+          "text": "Fa"
+        },
+        {
+          "id": "C",
+          "text": "Si"
+        },
+        {
+          "id": "D",
+          "text": "Sol"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Em Sol7, a setima e a nota Fa."
+    },
+    {
+      "id": "seventh_chords_027",
+      "prompt": "O conjunto Sol, Si, Re, Fa sustenido corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Solm7(b5)"
+        },
+        {
+          "id": "B",
+          "text": "Sol7"
+        },
+        {
+          "id": "C",
+          "text": "Solmaj7"
+        },
+        {
+          "id": "D",
+          "text": "Solm7"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Esse conjunto contem terca maior e setima maior, formando Solmaj7."
+    },
+    {
+      "id": "seventh_chords_028",
+      "prompt": "O conjunto Sol, Si bemol, Re, Fa corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Solmaj7"
+        },
+        {
+          "id": "B",
+          "text": "Solm7(b5)"
+        },
+        {
+          "id": "C",
+          "text": "Sol7"
+        },
+        {
+          "id": "D",
+          "text": "Solm7"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Esse conjunto contem terca menor e setima menor, formando Solm7."
+    },
+    {
+      "id": "seventh_chords_029",
+      "prompt": "Quais notas formam o acorde de Lamaj7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La, Do sustenido, Mi, Sol sustenido"
+        },
+        {
+          "id": "B",
+          "text": "La, Do sustenido, Mi, Sol"
+        },
+        {
+          "id": "C",
+          "text": "La, Do, Mi, Sol"
+        },
+        {
+          "id": "D",
+          "text": "La, Do, Mi bemol, Sol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O acorde maj7 tem terca maior, quinta justa e setima maior."
+    },
+    {
+      "id": "seventh_chords_030",
+      "prompt": "Quais notas formam o acorde de La7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La, Do, Mi bemol, Sol"
+        },
+        {
+          "id": "B",
+          "text": "La, Do sustenido, Mi, Sol"
+        },
+        {
+          "id": "C",
+          "text": "La, Do, Mi, Sol"
+        },
+        {
+          "id": "D",
+          "text": "La, Do sustenido, Mi, Sol sustenido"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O acorde dominante com setima usa terca maior e setima menor."
+    },
+    {
+      "id": "seventh_chords_031",
+      "prompt": "Quais notas formam o acorde de Lam7?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La, Do sustenido, Mi, Sol"
+        },
+        {
+          "id": "B",
+          "text": "La, Do sustenido, Mi, Sol sustenido"
+        },
+        {
+          "id": "C",
+          "text": "La, Do, Mi, Sol"
+        },
+        {
+          "id": "D",
+          "text": "La, Do, Mi bemol, Sol"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O acorde m7 combina terca menor com setima menor."
+    },
+    {
+      "id": "seventh_chords_032",
+      "prompt": "Quais notas formam o acorde de Lam7(b5)?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La, Do sustenido, Mi, Sol"
+        },
+        {
+          "id": "B",
+          "text": "La, Do, Mi, Sol"
+        },
+        {
+          "id": "C",
+          "text": "La, Do sustenido, Mi, Sol sustenido"
+        },
+        {
+          "id": "D",
+          "text": "La, Do, Mi bemol, Sol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O acorde m7(b5) possui terca menor, quinta diminuta e setima menor."
+    },
+    {
+      "id": "seventh_chords_033",
+      "prompt": "No acorde de La7, qual nota exerce a funcao de setima?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol"
+        },
+        {
+          "id": "B",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "La"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Em La7, a setima e a nota Sol."
+    },
+    {
+      "id": "seventh_chords_034",
+      "prompt": "O conjunto La, Do sustenido, Mi, Sol sustenido corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La7"
+        },
+        {
+          "id": "B",
+          "text": "Lamaj7"
+        },
+        {
+          "id": "C",
+          "text": "Lam7"
+        },
+        {
+          "id": "D",
+          "text": "Lam7(b5)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Esse conjunto contem terca maior e setima maior, formando Lamaj7."
+    },
+    {
+      "id": "seventh_chords_035",
+      "prompt": "O conjunto La, Do, Mi, Sol corresponde a qual acorde?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "CHORD_CONSTRUCTION",
+      "tonality": "",
+      "chordCategory": "Com setima",
+      "studyGroups": [
+        "Harmonia",
+        "Extensoes"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Lamaj7"
+        },
+        {
+          "id": "B",
+          "text": "La7"
+        },
+        {
+          "id": "C",
+          "text": "Lam7"
+        },
+        {
+          "id": "D",
+          "text": "Lam7(b5)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Esse conjunto contem terca menor e setima menor, formando Lam7."
+    }
+  ]
 }

@@ -1,1164 +1,1164 @@
 {
-    "topic":  {
-                  "id":  "harmonic-field",
-                  "title":  "Campo harmonico",
-                  "description":  "Funcoes harmonicas e acordes diatonicos de cada tonalidade."
-              },
-    "questions":  [
-                      {
-                          "id":  "harmonic_field_001",
-                          "prompt":  "No campo harmonico de Do maior, qual acorde aparece no I grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Do maior, o I grau e Do maior."
-                      },
-                      {
-                          "id":  "harmonic_field_002",
-                          "prompt":  "No campo harmonico de Do maior, qual acorde aparece no II grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Do maior, o II grau e Re menor."
-                      },
-                      {
-                          "id":  "harmonic_field_003",
-                          "prompt":  "No campo harmonico de Do maior, qual acorde aparece no III grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Do maior, o III grau e Mi menor."
-                      },
-                      {
-                          "id":  "harmonic_field_004",
-                          "prompt":  "No campo harmonico de Do maior, qual acorde aparece no IV grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si diminuto"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Do maior, o IV grau e Fa maior."
-                      },
-                      {
-                          "id":  "harmonic_field_005",
-                          "prompt":  "No campo harmonico de Do maior, qual acorde aparece no V grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si diminuto"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Do maior, o V grau e Sol maior."
-                      },
-                      {
-                          "id":  "harmonic_field_006",
-                          "prompt":  "No campo harmonico de Do maior, qual acorde aparece no VI grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si diminuto"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Do maior, o VI grau e La menor."
-                      },
-                      {
-                          "id":  "harmonic_field_007",
-                          "prompt":  "No campo harmonico de Do maior, qual acorde aparece no VII grau?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Do maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si diminuto"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Do maior, o VII grau e Si diminuto."
-                      },
-                      {
-                          "id":  "harmonic_field_008",
-                          "prompt":  "No campo harmonico de Sol maior, qual acorde aparece no I grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Sol maior, o I grau e Sol maior."
-                      },
-                      {
-                          "id":  "harmonic_field_009",
-                          "prompt":  "No campo harmonico de Sol maior, qual acorde aparece no II grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Sol maior, o II grau e La menor."
-                      },
-                      {
-                          "id":  "harmonic_field_010",
-                          "prompt":  "No campo harmonico de Sol maior, qual acorde aparece no III grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Sol maior, o III grau e Si menor."
-                      },
-                      {
-                          "id":  "harmonic_field_011",
-                          "prompt":  "No campo harmonico de Sol maior, qual acorde aparece no IV grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido diminuto"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Sol maior, o IV grau e Do maior."
-                      },
-                      {
-                          "id":  "harmonic_field_012",
-                          "prompt":  "No campo harmonico de Sol maior, qual acorde aparece no V grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Sol maior, o V grau e Re maior."
-                      },
-                      {
-                          "id":  "harmonic_field_013",
-                          "prompt":  "No campo harmonico de Sol maior, qual acorde aparece no VI grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Sol maior, o VI grau e Mi menor."
-                      },
-                      {
-                          "id":  "harmonic_field_014",
-                          "prompt":  "No campo harmonico de Sol maior, qual acorde aparece no VII grau?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Sol maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Sol maior, o VII grau e Fa sustenido diminuto."
-                      },
-                      {
-                          "id":  "harmonic_field_015",
-                          "prompt":  "No campo harmonico de Re maior, qual acorde aparece no I grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Re maior, o I grau e Re maior."
-                      },
-                      {
-                          "id":  "harmonic_field_016",
-                          "prompt":  "No campo harmonico de Re maior, qual acorde aparece no II grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa sustenido menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Re maior, o II grau e Mi menor."
-                      },
-                      {
-                          "id":  "harmonic_field_017",
-                          "prompt":  "No campo harmonico de Re maior, qual acorde aparece no III grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Re maior, o III grau e Fa sustenido menor."
-                      },
-                      {
-                          "id":  "harmonic_field_018",
-                          "prompt":  "No campo harmonico de Re maior, qual acorde aparece no IV grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do sustenido diminuto"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Re maior, o IV grau e Sol maior."
-                      },
-                      {
-                          "id":  "harmonic_field_019",
-                          "prompt":  "No campo harmonico de Re maior, qual acorde aparece no V grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Re maior, o V grau e La maior."
-                      },
-                      {
-                          "id":  "harmonic_field_020",
-                          "prompt":  "No campo harmonico de Re maior, qual acorde aparece no VI grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Re maior, o VI grau e Si menor."
-                      },
-                      {
-                          "id":  "harmonic_field_021",
-                          "prompt":  "No campo harmonico de Re maior, qual acorde aparece no VII grau?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Re maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Re maior, o VII grau e Do sustenido diminuto."
-                      },
-                      {
-                          "id":  "harmonic_field_022",
-                          "prompt":  "No campo harmonico de La maior, qual acorde aparece no I grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do sustenido menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de La maior, o I grau e La maior."
-                      },
-                      {
-                          "id":  "harmonic_field_023",
-                          "prompt":  "No campo harmonico de La maior, qual acorde aparece no II grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do sustenido menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de La maior, o II grau e Si menor."
-                      },
-                      {
-                          "id":  "harmonic_field_024",
-                          "prompt":  "No campo harmonico de La maior, qual acorde aparece no III grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do sustenido menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa sustenido menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de La maior, o III grau e Do sustenido menor."
-                      },
-                      {
-                          "id":  "harmonic_field_025",
-                          "prompt":  "No campo harmonico de La maior, qual acorde aparece no IV grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa sustenido menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol sustenido diminuto"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de La maior, o IV grau e Re maior."
-                      },
-                      {
-                          "id":  "harmonic_field_026",
-                          "prompt":  "No campo harmonico de La maior, qual acorde aparece no V grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa sustenido menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de La maior, o V grau e Mi maior."
-                      },
-                      {
-                          "id":  "harmonic_field_027",
-                          "prompt":  "No campo harmonico de La maior, qual acorde aparece no VI grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de La maior, o VI grau e Fa sustenido menor."
-                      },
-                      {
-                          "id":  "harmonic_field_028",
-                          "prompt":  "No campo harmonico de La maior, qual acorde aparece no VII grau?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "La maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol sustenido diminuto"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do sustenido menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de La maior, o VII grau e Sol sustenido diminuto."
-                      },
-                      {
-                          "id":  "harmonic_field_029",
-                          "prompt":  "No campo harmonico de Fa maior, qual acorde aparece no I grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si bemol maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Fa maior, o I grau e Fa maior."
-                      },
-                      {
-                          "id":  "harmonic_field_030",
-                          "prompt":  "No campo harmonico de Fa maior, qual acorde aparece no II grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si bemol maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Fa maior, o II grau e Sol menor."
-                      },
-                      {
-                          "id":  "harmonic_field_031",
-                          "prompt":  "No campo harmonico de Fa maior, qual acorde aparece no III grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si bemol maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Fa maior, o III grau e La menor."
-                      },
-                      {
-                          "id":  "harmonic_field_032",
-                          "prompt":  "No campo harmonico de Fa maior, qual acorde aparece no IV grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si bemol maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi diminuto"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Fa maior, o IV grau e Si bemol maior."
-                      },
-                      {
-                          "id":  "harmonic_field_033",
-                          "prompt":  "No campo harmonico de Fa maior, qual acorde aparece no V grau?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi diminuto"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Fa maior"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Fa maior, o V grau e Do maior."
-                      },
-                      {
-                          "id":  "harmonic_field_034",
-                          "prompt":  "No campo harmonico de Fa maior, qual acorde aparece no VI grau?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi diminuto"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sol menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Fa maior, o VI grau e Re menor."
-                      },
-                      {
-                          "id":  "harmonic_field_035",
-                          "prompt":  "No campo harmonico de Fa maior, qual acorde aparece no VII grau?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "HARMONY_ANALYSIS",
-                          "tonality":  "Fa maior",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Harmonia",
-                                              "Campo harmonico"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi diminuto"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "La menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "No campo harmonico de Fa maior, o VII grau e Mi diminuto."
-                      }
-                  ]
+  "topic": {
+    "id": "harmonic-field",
+    "title": "Campo harmonico",
+    "description": "Funcoes harmonicas e acordes diatonicos de cada tonalidade."
+  },
+  "questions": [
+    {
+      "id": "harmonic_field_001",
+      "prompt": "No campo harmonico de Do maior, qual acorde aparece no I grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do maior"
+        },
+        {
+          "id": "B",
+          "text": "Re menor"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Fa maior"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de Do maior, o I grau e Do maior."
+    },
+    {
+      "id": "harmonic_field_002",
+      "prompt": "No campo harmonico de Do maior, qual acorde aparece no II grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa maior"
+        },
+        {
+          "id": "B",
+          "text": "Re menor"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Sol maior"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de Do maior, o II grau e Re menor."
+    },
+    {
+      "id": "harmonic_field_003",
+      "prompt": "No campo harmonico de Do maior, qual acorde aparece no III grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La menor"
+        },
+        {
+          "id": "B",
+          "text": "Fa maior"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Sol maior"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de Do maior, o III grau e Mi menor."
+    },
+    {
+      "id": "harmonic_field_004",
+      "prompt": "No campo harmonico de Do maior, qual acorde aparece no IV grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol maior"
+        },
+        {
+          "id": "B",
+          "text": "Si diminuto"
+        },
+        {
+          "id": "C",
+          "text": "La menor"
+        },
+        {
+          "id": "D",
+          "text": "Fa maior"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "No campo harmonico de Do maior, o IV grau e Fa maior."
+    },
+    {
+      "id": "harmonic_field_005",
+      "prompt": "No campo harmonico de Do maior, qual acorde aparece no V grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol maior"
+        },
+        {
+          "id": "B",
+          "text": "La menor"
+        },
+        {
+          "id": "C",
+          "text": "Si diminuto"
+        },
+        {
+          "id": "D",
+          "text": "Do maior"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de Do maior, o V grau e Sol maior."
+    },
+    {
+      "id": "harmonic_field_006",
+      "prompt": "No campo harmonico de Do maior, qual acorde aparece no VI grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re menor"
+        },
+        {
+          "id": "B",
+          "text": "La menor"
+        },
+        {
+          "id": "C",
+          "text": "Do maior"
+        },
+        {
+          "id": "D",
+          "text": "Si diminuto"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de Do maior, o VI grau e La menor."
+    },
+    {
+      "id": "harmonic_field_007",
+      "prompt": "No campo harmonico de Do maior, qual acorde aparece no VII grau?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Do maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do maior"
+        },
+        {
+          "id": "B",
+          "text": "Re menor"
+        },
+        {
+          "id": "C",
+          "text": "Si diminuto"
+        },
+        {
+          "id": "D",
+          "text": "Mi menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de Do maior, o VII grau e Si diminuto."
+    },
+    {
+      "id": "harmonic_field_008",
+      "prompt": "No campo harmonico de Sol maior, qual acorde aparece no I grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si menor"
+        },
+        {
+          "id": "B",
+          "text": "La menor"
+        },
+        {
+          "id": "C",
+          "text": "Do maior"
+        },
+        {
+          "id": "D",
+          "text": "Sol maior"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "No campo harmonico de Sol maior, o I grau e Sol maior."
+    },
+    {
+      "id": "harmonic_field_009",
+      "prompt": "No campo harmonico de Sol maior, qual acorde aparece no II grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La menor"
+        },
+        {
+          "id": "B",
+          "text": "Si menor"
+        },
+        {
+          "id": "C",
+          "text": "Do maior"
+        },
+        {
+          "id": "D",
+          "text": "Re maior"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de Sol maior, o II grau e La menor."
+    },
+    {
+      "id": "harmonic_field_010",
+      "prompt": "No campo harmonico de Sol maior, qual acorde aparece no III grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do maior"
+        },
+        {
+          "id": "B",
+          "text": "Si menor"
+        },
+        {
+          "id": "C",
+          "text": "Re maior"
+        },
+        {
+          "id": "D",
+          "text": "Mi menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de Sol maior, o III grau e Si menor."
+    },
+    {
+      "id": "harmonic_field_011",
+      "prompt": "No campo harmonico de Sol maior, qual acorde aparece no IV grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi menor"
+        },
+        {
+          "id": "B",
+          "text": "Re maior"
+        },
+        {
+          "id": "C",
+          "text": "Do maior"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido diminuto"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de Sol maior, o IV grau e Do maior."
+    },
+    {
+      "id": "harmonic_field_012",
+      "prompt": "No campo harmonico de Sol maior, qual acorde aparece no V grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol maior"
+        },
+        {
+          "id": "B",
+          "text": "Mi menor"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido diminuto"
+        },
+        {
+          "id": "D",
+          "text": "Re maior"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "No campo harmonico de Sol maior, o V grau e Re maior."
+    },
+    {
+      "id": "harmonic_field_013",
+      "prompt": "No campo harmonico de Sol maior, qual acorde aparece no VI grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi menor"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido diminuto"
+        },
+        {
+          "id": "C",
+          "text": "Sol maior"
+        },
+        {
+          "id": "D",
+          "text": "La menor"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de Sol maior, o VI grau e Mi menor."
+    },
+    {
+      "id": "harmonic_field_014",
+      "prompt": "No campo harmonico de Sol maior, qual acorde aparece no VII grau?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Sol maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La menor"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido diminuto"
+        },
+        {
+          "id": "C",
+          "text": "Sol maior"
+        },
+        {
+          "id": "D",
+          "text": "Si menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de Sol maior, o VII grau e Fa sustenido diminuto."
+    },
+    {
+      "id": "harmonic_field_015",
+      "prompt": "No campo harmonico de Re maior, qual acorde aparece no I grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol maior"
+        },
+        {
+          "id": "B",
+          "text": "Mi menor"
+        },
+        {
+          "id": "C",
+          "text": "Re maior"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de Re maior, o I grau e Re maior."
+    },
+    {
+      "id": "harmonic_field_016",
+      "prompt": "No campo harmonico de Re maior, qual acorde aparece no II grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido menor"
+        },
+        {
+          "id": "B",
+          "text": "La maior"
+        },
+        {
+          "id": "C",
+          "text": "Sol maior"
+        },
+        {
+          "id": "D",
+          "text": "Mi menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "No campo harmonico de Re maior, o II grau e Mi menor."
+    },
+    {
+      "id": "harmonic_field_017",
+      "prompt": "No campo harmonico de Re maior, qual acorde aparece no III grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido menor"
+        },
+        {
+          "id": "B",
+          "text": "Sol maior"
+        },
+        {
+          "id": "C",
+          "text": "La maior"
+        },
+        {
+          "id": "D",
+          "text": "Si menor"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de Re maior, o III grau e Fa sustenido menor."
+    },
+    {
+      "id": "harmonic_field_018",
+      "prompt": "No campo harmonico de Re maior, qual acorde aparece no IV grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do sustenido diminuto"
+        },
+        {
+          "id": "B",
+          "text": "Sol maior"
+        },
+        {
+          "id": "C",
+          "text": "Si menor"
+        },
+        {
+          "id": "D",
+          "text": "La maior"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de Re maior, o IV grau e Sol maior."
+    },
+    {
+      "id": "harmonic_field_019",
+      "prompt": "No campo harmonico de Re maior, qual acorde aparece no V grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si menor"
+        },
+        {
+          "id": "B",
+          "text": "Do sustenido diminuto"
+        },
+        {
+          "id": "C",
+          "text": "La maior"
+        },
+        {
+          "id": "D",
+          "text": "Re maior"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de Re maior, o V grau e La maior."
+    },
+    {
+      "id": "harmonic_field_020",
+      "prompt": "No campo harmonico de Re maior, qual acorde aparece no VI grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re maior"
+        },
+        {
+          "id": "B",
+          "text": "Do sustenido diminuto"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Si menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "No campo harmonico de Re maior, o VI grau e Si menor."
+    },
+    {
+      "id": "harmonic_field_021",
+      "prompt": "No campo harmonico de Re maior, qual acorde aparece no VII grau?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Re maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do sustenido diminuto"
+        },
+        {
+          "id": "B",
+          "text": "Re maior"
+        },
+        {
+          "id": "C",
+          "text": "Mi menor"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido menor"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de Re maior, o VII grau e Do sustenido diminuto."
+    },
+    {
+      "id": "harmonic_field_022",
+      "prompt": "No campo harmonico de La maior, qual acorde aparece no I grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si menor"
+        },
+        {
+          "id": "B",
+          "text": "La maior"
+        },
+        {
+          "id": "C",
+          "text": "Do sustenido menor"
+        },
+        {
+          "id": "D",
+          "text": "Re maior"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de La maior, o I grau e La maior."
+    },
+    {
+      "id": "harmonic_field_023",
+      "prompt": "No campo harmonico de La maior, qual acorde aparece no II grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re maior"
+        },
+        {
+          "id": "B",
+          "text": "Do sustenido menor"
+        },
+        {
+          "id": "C",
+          "text": "Si menor"
+        },
+        {
+          "id": "D",
+          "text": "Mi maior"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de La maior, o II grau e Si menor."
+    },
+    {
+      "id": "harmonic_field_024",
+      "prompt": "No campo harmonico de La maior, qual acorde aparece no III grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa sustenido menor"
+        },
+        {
+          "id": "B",
+          "text": "Re maior"
+        },
+        {
+          "id": "C",
+          "text": "Mi maior"
+        },
+        {
+          "id": "D",
+          "text": "Do sustenido menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "No campo harmonico de La maior, o III grau e Do sustenido menor."
+    },
+    {
+      "id": "harmonic_field_025",
+      "prompt": "No campo harmonico de La maior, qual acorde aparece no IV grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re maior"
+        },
+        {
+          "id": "B",
+          "text": "Mi maior"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido menor"
+        },
+        {
+          "id": "D",
+          "text": "Sol sustenido diminuto"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de La maior, o IV grau e Re maior."
+    },
+    {
+      "id": "harmonic_field_026",
+      "prompt": "No campo harmonico de La maior, qual acorde aparece no V grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol sustenido diminuto"
+        },
+        {
+          "id": "B",
+          "text": "Mi maior"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido menor"
+        },
+        {
+          "id": "D",
+          "text": "La maior"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de La maior, o V grau e Mi maior."
+    },
+    {
+      "id": "harmonic_field_027",
+      "prompt": "No campo harmonico de La maior, qual acorde aparece no VI grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si menor"
+        },
+        {
+          "id": "B",
+          "text": "Sol sustenido diminuto"
+        },
+        {
+          "id": "C",
+          "text": "Fa sustenido menor"
+        },
+        {
+          "id": "D",
+          "text": "La maior"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de La maior, o VI grau e Fa sustenido menor."
+    },
+    {
+      "id": "harmonic_field_028",
+      "prompt": "No campo harmonico de La maior, qual acorde aparece no VII grau?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "La maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La maior"
+        },
+        {
+          "id": "B",
+          "text": "Do sustenido menor"
+        },
+        {
+          "id": "C",
+          "text": "Si menor"
+        },
+        {
+          "id": "D",
+          "text": "Sol sustenido diminuto"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "No campo harmonico de La maior, o VII grau e Sol sustenido diminuto."
+    },
+    {
+      "id": "harmonic_field_029",
+      "prompt": "No campo harmonico de Fa maior, qual acorde aparece no I grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa maior"
+        },
+        {
+          "id": "B",
+          "text": "Sol menor"
+        },
+        {
+          "id": "C",
+          "text": "La menor"
+        },
+        {
+          "id": "D",
+          "text": "Si bemol maior"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de Fa maior, o I grau e Fa maior."
+    },
+    {
+      "id": "harmonic_field_030",
+      "prompt": "No campo harmonico de Fa maior, qual acorde aparece no II grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do maior"
+        },
+        {
+          "id": "B",
+          "text": "Sol menor"
+        },
+        {
+          "id": "C",
+          "text": "Si bemol maior"
+        },
+        {
+          "id": "D",
+          "text": "La menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de Fa maior, o II grau e Sol menor."
+    },
+    {
+      "id": "harmonic_field_031",
+      "prompt": "No campo harmonico de Fa maior, qual acorde aparece no III grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si bemol maior"
+        },
+        {
+          "id": "B",
+          "text": "Do maior"
+        },
+        {
+          "id": "C",
+          "text": "La menor"
+        },
+        {
+          "id": "D",
+          "text": "Re menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de Fa maior, o III grau e La menor."
+    },
+    {
+      "id": "harmonic_field_032",
+      "prompt": "No campo harmonico de Fa maior, qual acorde aparece no IV grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re menor"
+        },
+        {
+          "id": "B",
+          "text": "Do maior"
+        },
+        {
+          "id": "C",
+          "text": "Mi diminuto"
+        },
+        {
+          "id": "D",
+          "text": "Si bemol maior"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "No campo harmonico de Fa maior, o IV grau e Si bemol maior."
+    },
+    {
+      "id": "harmonic_field_033",
+      "prompt": "No campo harmonico de Fa maior, qual acorde aparece no V grau?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do maior"
+        },
+        {
+          "id": "B",
+          "text": "Re menor"
+        },
+        {
+          "id": "C",
+          "text": "Mi diminuto"
+        },
+        {
+          "id": "D",
+          "text": "Fa maior"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "No campo harmonico de Fa maior, o V grau e Do maior."
+    },
+    {
+      "id": "harmonic_field_034",
+      "prompt": "No campo harmonico de Fa maior, qual acorde aparece no VI grau?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi diminuto"
+        },
+        {
+          "id": "B",
+          "text": "Re menor"
+        },
+        {
+          "id": "C",
+          "text": "Fa maior"
+        },
+        {
+          "id": "D",
+          "text": "Sol menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "No campo harmonico de Fa maior, o VI grau e Re menor."
+    },
+    {
+      "id": "harmonic_field_035",
+      "prompt": "No campo harmonico de Fa maior, qual acorde aparece no VII grau?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "HARMONY_ANALYSIS",
+      "tonality": "Fa maior",
+      "chordCategory": "",
+      "studyGroups": [
+        "Harmonia",
+        "Campo harmonico"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol menor"
+        },
+        {
+          "id": "B",
+          "text": "Fa maior"
+        },
+        {
+          "id": "C",
+          "text": "Mi diminuto"
+        },
+        {
+          "id": "D",
+          "text": "La menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "No campo harmonico de Fa maior, o VII grau e Mi diminuto."
+    }
+  ]
 }

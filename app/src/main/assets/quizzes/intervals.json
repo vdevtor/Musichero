@@ -1,1164 +1,1164 @@
 {
-    "topic":  {
-                  "id":  "intervals",
-                  "title":  "Intervalos",
-                  "description":  "Distancias entre notas e suas qualidades."
-              },
-    "questions":  [
-                      {
-                          "id":  "intervals_001",
-                          "prompt":  "De Do ate Re, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Do ate Re, temos um intervalo de Segunda maior."
-                      },
-                      {
-                          "id":  "intervals_002",
-                          "prompt":  "De Re ate Mi, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Re ate Mi, temos um intervalo de Segunda maior."
-                      },
-                      {
-                          "id":  "intervals_003",
-                          "prompt":  "De Fa ate Sol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Fa ate Sol, temos um intervalo de Segunda maior."
-                      },
-                      {
-                          "id":  "intervals_004",
-                          "prompt":  "De Sol ate La, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Sol ate La, temos um intervalo de Segunda maior."
-                      },
-                      {
-                          "id":  "intervals_005",
-                          "prompt":  "De La ate Si, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De La ate Si, temos um intervalo de Segunda maior."
-                      },
-                      {
-                          "id":  "intervals_006",
-                          "prompt":  "De Si bemol ate Do, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Si bemol ate Do, temos um intervalo de Segunda maior."
-                      },
-                      {
-                          "id":  "intervals_007",
-                          "prompt":  "De Mi bemol ate Fa, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Mi bemol ate Fa, temos um intervalo de Segunda maior."
-                      },
-                      {
-                          "id":  "intervals_008",
-                          "prompt":  "De Mi ate Fa, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Mi ate Fa, temos um intervalo de Segunda menor."
-                      },
-                      {
-                          "id":  "intervals_009",
-                          "prompt":  "De Si ate Do, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Si ate Do, temos um intervalo de Segunda menor."
-                      },
-                      {
-                          "id":  "intervals_010",
-                          "prompt":  "De Fa sustenido ate Sol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Fa sustenido ate Sol, temos um intervalo de Segunda menor."
-                      },
-                      {
-                          "id":  "intervals_011",
-                          "prompt":  "De Do sustenido ate Re, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Do sustenido ate Re, temos um intervalo de Segunda menor."
-                      },
-                      {
-                          "id":  "intervals_012",
-                          "prompt":  "De La ate Si bemol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De La ate Si bemol, temos um intervalo de Segunda menor."
-                      },
-                      {
-                          "id":  "intervals_013",
-                          "prompt":  "De Re ate Mi bemol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Re ate Mi bemol, temos um intervalo de Segunda menor."
-                      },
-                      {
-                          "id":  "intervals_014",
-                          "prompt":  "De Sol ate La bemol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Sol ate La bemol, temos um intervalo de Segunda menor."
-                      },
-                      {
-                          "id":  "intervals_015",
-                          "prompt":  "De Do ate Mi, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Do ate Mi, temos um intervalo de Terca maior."
-                      },
-                      {
-                          "id":  "intervals_016",
-                          "prompt":  "De Fa ate La, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Fa ate La, temos um intervalo de Terca maior."
-                      },
-                      {
-                          "id":  "intervals_017",
-                          "prompt":  "De Sol ate Si, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Sol ate Si, temos um intervalo de Terca maior."
-                      },
-                      {
-                          "id":  "intervals_018",
-                          "prompt":  "De Re ate Fa sustenido, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Re ate Fa sustenido, temos um intervalo de Terca maior."
-                      },
-                      {
-                          "id":  "intervals_019",
-                          "prompt":  "De La ate Do sustenido, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De La ate Do sustenido, temos um intervalo de Terca maior."
-                      },
-                      {
-                          "id":  "intervals_020",
-                          "prompt":  "De Si bemol ate Re, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Si bemol ate Re, temos um intervalo de Terca maior."
-                      },
-                      {
-                          "id":  "intervals_021",
-                          "prompt":  "De Mi bemol ate Sol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Mi bemol ate Sol, temos um intervalo de Terca maior."
-                      },
-                      {
-                          "id":  "intervals_022",
-                          "prompt":  "De La ate Do, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De La ate Do, temos um intervalo de Terca menor."
-                      },
-                      {
-                          "id":  "intervals_023",
-                          "prompt":  "De Si ate Re, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Si ate Re, temos um intervalo de Terca menor."
-                      },
-                      {
-                          "id":  "intervals_024",
-                          "prompt":  "De Re ate Fa, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Re ate Fa, temos um intervalo de Terca menor."
-                      },
-                      {
-                          "id":  "intervals_025",
-                          "prompt":  "De Mi ate Sol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Mi ate Sol, temos um intervalo de Terca menor."
-                      },
-                      {
-                          "id":  "intervals_026",
-                          "prompt":  "De Sol ate Si bemol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Sol ate Si bemol, temos um intervalo de Terca menor."
-                      },
-                      {
-                          "id":  "intervals_027",
-                          "prompt":  "De Do ate Mi bemol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Do ate Mi bemol, temos um intervalo de Terca menor."
-                      },
-                      {
-                          "id":  "intervals_028",
-                          "prompt":  "De Fa ate La bemol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Terca menor"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Segunda menor"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Quarta justa"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Fa ate La bemol, temos um intervalo de Terca menor."
-                      },
-                      {
-                          "id":  "intervals_029",
-                          "prompt":  "De Do ate Sol, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Quinta justa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Quarta justa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sexta menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Do ate Sol, temos um intervalo de Quinta justa."
-                      },
-                      {
-                          "id":  "intervals_030",
-                          "prompt":  "De Re ate La, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Quinta justa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Quarta justa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sexta menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Re ate La, temos um intervalo de Quinta justa."
-                      },
-                      {
-                          "id":  "intervals_031",
-                          "prompt":  "De Mi ate Si, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Quinta justa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Quarta justa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sexta menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Mi ate Si, temos um intervalo de Quinta justa."
-                      },
-                      {
-                          "id":  "intervals_032",
-                          "prompt":  "De Fa ate Do, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Quinta justa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Quarta justa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sexta menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Fa ate Do, temos um intervalo de Quinta justa."
-                      },
-                      {
-                          "id":  "intervals_033",
-                          "prompt":  "De Sol ate Re, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Quinta justa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Quarta justa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sexta menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Sol ate Re, temos um intervalo de Quinta justa."
-                      },
-                      {
-                          "id":  "intervals_034",
-                          "prompt":  "De La ate Mi, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Quinta justa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Quarta justa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sexta menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De La ate Mi, temos um intervalo de Quinta justa."
-                      },
-                      {
-                          "id":  "intervals_035",
-                          "prompt":  "De Si ate Fa sustenido, qual intervalo e formado?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "INTERVAL_IDENTIFICATION",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Intervalos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Quinta justa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Quarta justa"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Terca maior"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Sexta menor"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "De Si ate Fa sustenido, temos um intervalo de Quinta justa."
-                      }
-                  ]
+  "topic": {
+    "id": "intervals",
+    "title": "Intervalos",
+    "description": "Distancias entre notas e suas qualidades."
+  },
+  "questions": [
+    {
+      "id": "intervals_001",
+      "prompt": "De Do ate Re, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "B",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De Do ate Re, temos um intervalo de Segunda maior."
+    },
+    {
+      "id": "intervals_002",
+      "prompt": "De Re ate Mi, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca maior"
+        },
+        {
+          "id": "B",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "C",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De Re ate Mi, temos um intervalo de Segunda maior."
+    },
+    {
+      "id": "intervals_003",
+      "prompt": "De Fa ate Sol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "C",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "D",
+          "text": "Terca maior"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De Fa ate Sol, temos um intervalo de Segunda maior."
+    },
+    {
+      "id": "intervals_004",
+      "prompt": "De Sol ate La, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "B",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Segunda maior"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "De Sol ate La, temos um intervalo de Segunda maior."
+    },
+    {
+      "id": "intervals_005",
+      "prompt": "De La ate Si, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "B",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De La ate Si, temos um intervalo de Segunda maior."
+    },
+    {
+      "id": "intervals_006",
+      "prompt": "De Si bemol ate Do, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Segunda menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De Si bemol ate Do, temos um intervalo de Segunda maior."
+    },
+    {
+      "id": "intervals_007",
+      "prompt": "De Mi bemol ate Fa, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "B",
+          "text": "Terca maior"
+        },
+        {
+          "id": "C",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De Mi bemol ate Fa, temos um intervalo de Segunda maior."
+    },
+    {
+      "id": "intervals_008",
+      "prompt": "De Mi ate Fa, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca menor"
+        },
+        {
+          "id": "B",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "C",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "D",
+          "text": "Segunda menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "De Mi ate Fa, temos um intervalo de Segunda menor."
+    },
+    {
+      "id": "intervals_009",
+      "prompt": "De Si ate Do, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "B",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "C",
+          "text": "Terca menor"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De Si ate Do, temos um intervalo de Segunda menor."
+    },
+    {
+      "id": "intervals_010",
+      "prompt": "De Fa sustenido ate Sol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "B",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "C",
+          "text": "Terca menor"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De Fa sustenido ate Sol, temos um intervalo de Segunda menor."
+    },
+    {
+      "id": "intervals_011",
+      "prompt": "De Do sustenido ate Re, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca menor"
+        },
+        {
+          "id": "B",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "C",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De Do sustenido ate Re, temos um intervalo de Segunda menor."
+    },
+    {
+      "id": "intervals_012",
+      "prompt": "De La ate Si bemol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "C",
+          "text": "Terca menor"
+        },
+        {
+          "id": "D",
+          "text": "Segunda menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "De La ate Si bemol, temos um intervalo de Segunda menor."
+    },
+    {
+      "id": "intervals_013",
+      "prompt": "De Re ate Mi bemol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "B",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "C",
+          "text": "Terca menor"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De Re ate Mi bemol, temos um intervalo de Segunda menor."
+    },
+    {
+      "id": "intervals_014",
+      "prompt": "De Sol ate La bemol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca menor"
+        },
+        {
+          "id": "B",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "C",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De Sol ate La bemol, temos um intervalo de Segunda menor."
+    },
+    {
+      "id": "intervals_015",
+      "prompt": "De Do ate Mi, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Terca menor"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Segunda maior"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De Do ate Mi, temos um intervalo de Terca maior."
+    },
+    {
+      "id": "intervals_016",
+      "prompt": "De Fa ate La, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca menor"
+        },
+        {
+          "id": "B",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "C",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "D",
+          "text": "Terca maior"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "De Fa ate La, temos um intervalo de Terca maior."
+    },
+    {
+      "id": "intervals_017",
+      "prompt": "De Sol ate Si, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca maior"
+        },
+        {
+          "id": "B",
+          "text": "Terca menor"
+        },
+        {
+          "id": "C",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De Sol ate Si, temos um intervalo de Terca maior."
+    },
+    {
+      "id": "intervals_018",
+      "prompt": "De Re ate Fa sustenido, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Terca maior"
+        },
+        {
+          "id": "C",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "D",
+          "text": "Terca menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De Re ate Fa sustenido, temos um intervalo de Terca maior."
+    },
+    {
+      "id": "intervals_019",
+      "prompt": "De La ate Do sustenido, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca menor"
+        },
+        {
+          "id": "B",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De La ate Do sustenido, temos um intervalo de Terca maior."
+    },
+    {
+      "id": "intervals_020",
+      "prompt": "De Si bemol ate Re, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "B",
+          "text": "Terca menor"
+        },
+        {
+          "id": "C",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "D",
+          "text": "Terca maior"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "De Si bemol ate Re, temos um intervalo de Terca maior."
+    },
+    {
+      "id": "intervals_021",
+      "prompt": "De Mi bemol ate Sol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca maior"
+        },
+        {
+          "id": "B",
+          "text": "Terca menor"
+        },
+        {
+          "id": "C",
+          "text": "Segunda maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De Mi bemol ate Sol, temos um intervalo de Terca maior."
+    },
+    {
+      "id": "intervals_022",
+      "prompt": "De La ate Do, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca maior"
+        },
+        {
+          "id": "B",
+          "text": "Terca menor"
+        },
+        {
+          "id": "C",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De La ate Do, temos um intervalo de Terca menor."
+    },
+    {
+      "id": "intervals_023",
+      "prompt": "De Si ate Re, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "B",
+          "text": "Terca maior"
+        },
+        {
+          "id": "C",
+          "text": "Terca menor"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De Si ate Re, temos um intervalo de Terca menor."
+    },
+    {
+      "id": "intervals_024",
+      "prompt": "De Re ate Fa, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Terca maior"
+        },
+        {
+          "id": "C",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "D",
+          "text": "Terca menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "De Re ate Fa, temos um intervalo de Terca menor."
+    },
+    {
+      "id": "intervals_025",
+      "prompt": "De Mi ate Sol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca menor"
+        },
+        {
+          "id": "B",
+          "text": "Terca maior"
+        },
+        {
+          "id": "C",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De Mi ate Sol, temos um intervalo de Terca menor."
+    },
+    {
+      "id": "intervals_026",
+      "prompt": "De Sol ate Si bemol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "B",
+          "text": "Terca menor"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De Sol ate Si bemol, temos um intervalo de Terca menor."
+    },
+    {
+      "id": "intervals_027",
+      "prompt": "De Do ate Mi bemol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Terca maior"
+        },
+        {
+          "id": "C",
+          "text": "Terca menor"
+        },
+        {
+          "id": "D",
+          "text": "Segunda menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De Do ate Mi bemol, temos um intervalo de Terca menor."
+    },
+    {
+      "id": "intervals_028",
+      "prompt": "De Fa ate La bemol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca maior"
+        },
+        {
+          "id": "B",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "C",
+          "text": "Segunda menor"
+        },
+        {
+          "id": "D",
+          "text": "Terca menor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "De Fa ate La bemol, temos um intervalo de Terca menor."
+    },
+    {
+      "id": "intervals_029",
+      "prompt": "De Do ate Sol, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quinta justa"
+        },
+        {
+          "id": "B",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Sexta menor"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De Do ate Sol, temos um intervalo de Quinta justa."
+    },
+    {
+      "id": "intervals_030",
+      "prompt": "De Re ate La, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sexta menor"
+        },
+        {
+          "id": "B",
+          "text": "Quinta justa"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Quarta justa"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De Re ate La, temos um intervalo de Quinta justa."
+    },
+    {
+      "id": "intervals_031",
+      "prompt": "De Mi ate Si, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Terca maior"
+        },
+        {
+          "id": "C",
+          "text": "Quinta justa"
+        },
+        {
+          "id": "D",
+          "text": "Sexta menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De Mi ate Si, temos um intervalo de Quinta justa."
+    },
+    {
+      "id": "intervals_032",
+      "prompt": "De Fa ate Do, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca maior"
+        },
+        {
+          "id": "B",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "C",
+          "text": "Sexta menor"
+        },
+        {
+          "id": "D",
+          "text": "Quinta justa"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "De Fa ate Do, temos um intervalo de Quinta justa."
+    },
+    {
+      "id": "intervals_033",
+      "prompt": "De Sol ate Re, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quinta justa"
+        },
+        {
+          "id": "B",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Sexta menor"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "De Sol ate Re, temos um intervalo de Quinta justa."
+    },
+    {
+      "id": "intervals_034",
+      "prompt": "De La ate Mi, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "B",
+          "text": "Quinta justa"
+        },
+        {
+          "id": "C",
+          "text": "Terca maior"
+        },
+        {
+          "id": "D",
+          "text": "Sexta menor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "De La ate Mi, temos um intervalo de Quinta justa."
+    },
+    {
+      "id": "intervals_035",
+      "prompt": "De Si ate Fa sustenido, qual intervalo e formado?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "INTERVAL_IDENTIFICATION",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Intervalos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Terca maior"
+        },
+        {
+          "id": "B",
+          "text": "Quarta justa"
+        },
+        {
+          "id": "C",
+          "text": "Quinta justa"
+        },
+        {
+          "id": "D",
+          "text": "Sexta menor"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "De Si ate Fa sustenido, temos um intervalo de Quinta justa."
+    }
+  ]
 }

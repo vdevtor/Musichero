@@ -1,1164 +1,1164 @@
 {
-    "topic":  {
-                  "id":  "accidentals",
-                  "title":  "Acidentes musicais",
-                  "description":  "Sustenidos, bemois e alteracoes aplicadas as notas."
-              },
-    "questions":  [
-                      {
-                          "id":  "accidentals_001",
-                          "prompt":  "Qual nota resulta de aplicar um sustenido em Do?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O sustenido eleva a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_002",
-                          "prompt":  "Qual nota resulta de aplicar um bemol em Do?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bemol abaixa a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_003",
-                          "prompt":  "Qual e a nota enarmonica de Do sustenido?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas enarmonicas tem o mesmo som com grafias diferentes."
-                      },
-                      {
-                          "id":  "accidentals_004",
-                          "prompt":  "Qual e a nota enarmonica de Do bemol?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
-                      },
-                      {
-                          "id":  "accidentals_005",
-                          "prompt":  "Se a nota Do sustenido recebe um bequadro, em qual nota ela se transforma?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
-                      },
-                      {
-                          "id":  "accidentals_006",
-                          "prompt":  "Qual nota resulta de aplicar um sustenido em Re?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O sustenido eleva a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_007",
-                          "prompt":  "Qual nota resulta de aplicar um bemol em Re?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Mi sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bemol abaixa a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_008",
-                          "prompt":  "Qual e a nota enarmonica de Re sustenido?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas enarmonicas tem o mesmo som com grafias diferentes."
-                      },
-                      {
-                          "id":  "accidentals_009",
-                          "prompt":  "Qual e a nota enarmonica de Re bemol?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
-                      },
-                      {
-                          "id":  "accidentals_010",
-                          "prompt":  "Se a nota Re sustenido recebe um bequadro, em qual nota ela se transforma?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Re bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
-                      },
-                      {
-                          "id":  "accidentals_011",
-                          "prompt":  "Qual nota resulta de aplicar um sustenido em Mi?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O sustenido eleva a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_012",
-                          "prompt":  "Qual nota resulta de aplicar um bemol em Mi?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bemol abaixa a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_013",
-                          "prompt":  "Qual e a nota enarmonica de Mi sustenido?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas enarmonicas tem o mesmo som com grafias diferentes."
-                      },
-                      {
-                          "id":  "accidentals_014",
-                          "prompt":  "Qual e a nota enarmonica de Mi bemol?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Re sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
-                      },
-                      {
-                          "id":  "accidentals_015",
-                          "prompt":  "Se a nota Mi sustenido recebe um bequadro, em qual nota ela se transforma?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Mi bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
-                      },
-                      {
-                          "id":  "accidentals_016",
-                          "prompt":  "Qual nota resulta de aplicar um sustenido em Fa?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O sustenido eleva a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_017",
-                          "prompt":  "Qual nota resulta de aplicar um bemol em Fa?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bemol abaixa a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_018",
-                          "prompt":  "Qual e a nota enarmonica de Fa sustenido?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas enarmonicas tem o mesmo som com grafias diferentes."
-                      },
-                      {
-                          "id":  "accidentals_019",
-                          "prompt":  "Qual e a nota enarmonica de Fa bemol?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Mi"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
-                      },
-                      {
-                          "id":  "accidentals_020",
-                          "prompt":  "Se a nota Fa sustenido recebe um bequadro, em qual nota ela se transforma?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Fa bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
-                      },
-                      {
-                          "id":  "accidentals_021",
-                          "prompt":  "Qual nota resulta de aplicar um sustenido em Sol?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O sustenido eleva a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_022",
-                          "prompt":  "Qual nota resulta de aplicar um bemol em Sol?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bemol abaixa a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_023",
-                          "prompt":  "Qual e a nota enarmonica de Sol sustenido?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas enarmonicas tem o mesmo som com grafias diferentes."
-                      },
-                      {
-                          "id":  "accidentals_024",
-                          "prompt":  "Qual e a nota enarmonica de Sol bemol?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Fa sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
-                      },
-                      {
-                          "id":  "accidentals_025",
-                          "prompt":  "Se a nota Sol sustenido recebe um bequadro, em qual nota ela se transforma?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Sol bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
-                      },
-                      {
-                          "id":  "accidentals_026",
-                          "prompt":  "Qual nota resulta de aplicar um sustenido em La?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O sustenido eleva a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_027",
-                          "prompt":  "Qual nota resulta de aplicar um bemol em La?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bemol abaixa a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_028",
-                          "prompt":  "Qual e a nota enarmonica de La sustenido?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas enarmonicas tem o mesmo som com grafias diferentes."
-                      },
-                      {
-                          "id":  "accidentals_029",
-                          "prompt":  "Qual e a nota enarmonica de La bemol?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Sol sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
-                      },
-                      {
-                          "id":  "accidentals_030",
-                          "prompt":  "Se a nota La sustenido recebe um bequadro, em qual nota ela se transforma?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "La bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
-                      },
-                      {
-                          "id":  "accidentals_031",
-                          "prompt":  "Qual nota resulta de aplicar um sustenido em Si?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do sustenido"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O sustenido eleva a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_032",
-                          "prompt":  "Qual nota resulta de aplicar um bemol em Si?",
-                          "supportingText":  "",
-                          "difficulty":  "BEGINNER",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Fundamentos",
-                                              "Leitura musical"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do bemol"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re sustenido"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bemol abaixa a nota em um semitom."
-                      },
-                      {
-                          "id":  "accidentals_033",
-                          "prompt":  "Qual e a nota enarmonica de Si sustenido?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Re bemol"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "Notas enarmonicas tem o mesmo som com grafias diferentes."
-                      },
-                      {
-                          "id":  "accidentals_034",
-                          "prompt":  "Qual e a nota enarmonica de Si bemol?",
-                          "supportingText":  "",
-                          "difficulty":  "INTERMEDIATE",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Enarmonia"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "La sustenido"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si sustenido"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Si"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
-                      },
-                      {
-                          "id":  "accidentals_035",
-                          "prompt":  "Se a nota Si sustenido recebe um bequadro, em qual nota ela se transforma?",
-                          "supportingText":  "",
-                          "difficulty":  "ADVANCED",
-                          "contentType":  "THEORY_CONCEPT",
-                          "tonality":  "",
-                          "chordCategory":  "",
-                          "studyGroups":  [
-                                              "Leitura musical",
-                                              "Fundamentos"
-                                          ],
-                          "options":  [
-                                          {
-                                              "id":  "A",
-                                              "text":  "Si"
-                                          },
-                                          {
-                                              "id":  "B",
-                                              "text":  "Si bemol"
-                                          },
-                                          {
-                                              "id":  "C",
-                                              "text":  "Do"
-                                          },
-                                          {
-                                              "id":  "D",
-                                              "text":  "Do"
-                                          }
-                                      ],
-                          "correctOptionId":  "A",
-                          "explanation":  "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
-                      }
-                  ]
+  "topic": {
+    "id": "accidentals",
+    "title": "Acidentes musicais",
+    "description": "Sustenidos, bemois e alteracoes aplicadas as notas."
+  },
+  "questions": [
+    {
+      "id": "accidentals_001",
+      "prompt": "Qual nota resulta de aplicar um sustenido em Do?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Do bemol"
+        },
+        {
+          "id": "C",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Mi bemol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O sustenido eleva a nota em um semitom."
+    },
+    {
+      "id": "accidentals_002",
+      "prompt": "Qual nota resulta de aplicar um bemol em Do?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Do bemol"
+        },
+        {
+          "id": "C",
+          "text": "Re bemol"
+        },
+        {
+          "id": "D",
+          "text": "Mi sustenido"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O bemol abaixa a nota em um semitom."
+    },
+    {
+      "id": "accidentals_003",
+      "prompt": "Qual e a nota enarmonica de Do sustenido?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi bemol"
+        },
+        {
+          "id": "B",
+          "text": "Do bemol"
+        },
+        {
+          "id": "C",
+          "text": "Re bemol"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Notas enarmonicas tem o mesmo som com grafias diferentes."
+    },
+    {
+      "id": "accidentals_004",
+      "prompt": "Qual e a nota enarmonica de Do bemol?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Si"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
+    },
+    {
+      "id": "accidentals_005",
+      "prompt": "Se a nota Do sustenido recebe um bequadro, em qual nota ela se transforma?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "Do bemol"
+        },
+        {
+          "id": "C",
+          "text": "Re bemol"
+        },
+        {
+          "id": "D",
+          "text": "Re"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
+    },
+    {
+      "id": "accidentals_006",
+      "prompt": "Qual nota resulta de aplicar um sustenido em Re?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi bemol"
+        },
+        {
+          "id": "B",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Re bemol"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O sustenido eleva a nota em um semitom."
+    },
+    {
+      "id": "accidentals_007",
+      "prompt": "Qual nota resulta de aplicar um bemol em Re?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do bemol"
+        },
+        {
+          "id": "B",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Re bemol"
+        },
+        {
+          "id": "D",
+          "text": "Mi sustenido"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O bemol abaixa a nota em um semitom."
+    },
+    {
+      "id": "accidentals_008",
+      "prompt": "Qual e a nota enarmonica de Re sustenido?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re bemol"
+        },
+        {
+          "id": "B",
+          "text": "Re bemol"
+        },
+        {
+          "id": "C",
+          "text": "Re"
+        },
+        {
+          "id": "D",
+          "text": "Mi bemol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Notas enarmonicas tem o mesmo som com grafias diferentes."
+    },
+    {
+      "id": "accidentals_009",
+      "prompt": "Qual e a nota enarmonica de Re bemol?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Re"
+        },
+        {
+          "id": "D",
+          "text": "Si"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
+    },
+    {
+      "id": "accidentals_010",
+      "prompt": "Se a nota Re sustenido recebe um bequadro, em qual nota ela se transforma?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi bemol"
+        },
+        {
+          "id": "B",
+          "text": "Re"
+        },
+        {
+          "id": "C",
+          "text": "Re bemol"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
+    },
+    {
+      "id": "accidentals_011",
+      "prompt": "Qual nota resulta de aplicar um sustenido em Mi?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi bemol"
+        },
+        {
+          "id": "B",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Mi sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Re bemol"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O sustenido eleva a nota em um semitom."
+    },
+    {
+      "id": "accidentals_012",
+      "prompt": "Qual nota resulta de aplicar um bemol em Mi?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Mi sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Do bemol"
+        },
+        {
+          "id": "D",
+          "text": "Mi bemol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O bemol abaixa a nota em um semitom."
+    },
+    {
+      "id": "accidentals_013",
+      "prompt": "Qual e a nota enarmonica de Mi sustenido?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa"
+        },
+        {
+          "id": "B",
+          "text": "Mi bemol"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "Re bemol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Notas enarmonicas tem o mesmo som com grafias diferentes."
+    },
+    {
+      "id": "accidentals_014",
+      "prompt": "Qual e a nota enarmonica de Mi bemol?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mi sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "Si"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
+    },
+    {
+      "id": "accidentals_015",
+      "prompt": "Se a nota Mi sustenido recebe um bequadro, em qual nota ela se transforma?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "Mi bemol"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "Fa"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
+    },
+    {
+      "id": "accidentals_016",
+      "prompt": "Qual nota resulta de aplicar um sustenido em Fa?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Fa bemol"
+        },
+        {
+          "id": "C",
+          "text": "Re bemol"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O sustenido eleva a nota em um semitom."
+    },
+    {
+      "id": "accidentals_017",
+      "prompt": "Qual nota resulta de aplicar um bemol em Fa?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa bemol"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Do bemol"
+        },
+        {
+          "id": "D",
+          "text": "Re sustenido"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O bemol abaixa a nota em um semitom."
+    },
+    {
+      "id": "accidentals_018",
+      "prompt": "Qual e a nota enarmonica de Fa sustenido?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re bemol"
+        },
+        {
+          "id": "B",
+          "text": "Sol bemol"
+        },
+        {
+          "id": "C",
+          "text": "Fa"
+        },
+        {
+          "id": "D",
+          "text": "Fa bemol"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Notas enarmonicas tem o mesmo som com grafias diferentes."
+    },
+    {
+      "id": "accidentals_019",
+      "prompt": "Qual e a nota enarmonica de Fa bemol?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa"
+        },
+        {
+          "id": "B",
+          "text": "Fa sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Mi"
+        },
+        {
+          "id": "D",
+          "text": "Si"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
+    },
+    {
+      "id": "accidentals_020",
+      "prompt": "Se a nota Fa sustenido recebe um bequadro, em qual nota ela se transforma?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Fa bemol"
+        },
+        {
+          "id": "B",
+          "text": "Do"
+        },
+        {
+          "id": "C",
+          "text": "Sol bemol"
+        },
+        {
+          "id": "D",
+          "text": "Fa"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
+    },
+    {
+      "id": "accidentals_021",
+      "prompt": "Qual nota resulta de aplicar um sustenido em Sol?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Sol bemol"
+        },
+        {
+          "id": "C",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Re bemol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O sustenido eleva a nota em um semitom."
+    },
+    {
+      "id": "accidentals_022",
+      "prompt": "Qual nota resulta de aplicar um bemol em Sol?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do bemol"
+        },
+        {
+          "id": "B",
+          "text": "Sol bemol"
+        },
+        {
+          "id": "C",
+          "text": "Sol sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Re sustenido"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O bemol abaixa a nota em um semitom."
+    },
+    {
+      "id": "accidentals_023",
+      "prompt": "Qual e a nota enarmonica de Sol sustenido?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol bemol"
+        },
+        {
+          "id": "B",
+          "text": "Sol"
+        },
+        {
+          "id": "C",
+          "text": "La bemol"
+        },
+        {
+          "id": "D",
+          "text": "Re bemol"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Notas enarmonicas tem o mesmo som com grafias diferentes."
+    },
+    {
+      "id": "accidentals_024",
+      "prompt": "Qual e a nota enarmonica de Sol bemol?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si"
+        },
+        {
+          "id": "B",
+          "text": "Sol sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Sol"
+        },
+        {
+          "id": "D",
+          "text": "Fa sustenido"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
+    },
+    {
+      "id": "accidentals_025",
+      "prompt": "Se a nota Sol sustenido recebe um bequadro, em qual nota ela se transforma?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol"
+        },
+        {
+          "id": "B",
+          "text": "Sol bemol"
+        },
+        {
+          "id": "C",
+          "text": "La bemol"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
+    },
+    {
+      "id": "accidentals_026",
+      "prompt": "Qual nota resulta de aplicar um sustenido em La?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La bemol"
+        },
+        {
+          "id": "B",
+          "text": "La sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Re bemol"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O sustenido eleva a nota em um semitom."
+    },
+    {
+      "id": "accidentals_027",
+      "prompt": "Qual nota resulta de aplicar um bemol em La?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "B",
+          "text": "La sustenido"
+        },
+        {
+          "id": "C",
+          "text": "La bemol"
+        },
+        {
+          "id": "D",
+          "text": "Do bemol"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O bemol abaixa a nota em um semitom."
+    },
+    {
+      "id": "accidentals_028",
+      "prompt": "Qual e a nota enarmonica de La sustenido?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "La"
+        },
+        {
+          "id": "B",
+          "text": "La bemol"
+        },
+        {
+          "id": "C",
+          "text": "Re bemol"
+        },
+        {
+          "id": "D",
+          "text": "Si bemol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Notas enarmonicas tem o mesmo som com grafias diferentes."
+    },
+    {
+      "id": "accidentals_029",
+      "prompt": "Qual e a nota enarmonica de La bemol?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Sol sustenido"
+        },
+        {
+          "id": "B",
+          "text": "La sustenido"
+        },
+        {
+          "id": "C",
+          "text": "La"
+        },
+        {
+          "id": "D",
+          "text": "Si"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
+    },
+    {
+      "id": "accidentals_030",
+      "prompt": "Se a nota La sustenido recebe um bequadro, em qual nota ela se transforma?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "La"
+        },
+        {
+          "id": "C",
+          "text": "Si bemol"
+        },
+        {
+          "id": "D",
+          "text": "La bemol"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
+    },
+    {
+      "id": "accidentals_031",
+      "prompt": "Qual nota resulta de aplicar um sustenido em Si?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Si bemol"
+        },
+        {
+          "id": "C",
+          "text": "Si sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Re bemol"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O sustenido eleva a nota em um semitom."
+    },
+    {
+      "id": "accidentals_032",
+      "prompt": "Qual nota resulta de aplicar um bemol em Si?",
+      "supportingText": "",
+      "difficulty": "BEGINNER",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Fundamentos",
+        "Leitura musical"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si sustenido"
+        },
+        {
+          "id": "B",
+          "text": "Re sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Do bemol"
+        },
+        {
+          "id": "D",
+          "text": "Si bemol"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "O bemol abaixa a nota em um semitom."
+    },
+    {
+      "id": "accidentals_033",
+      "prompt": "Qual e a nota enarmonica de Si sustenido?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Do"
+        },
+        {
+          "id": "B",
+          "text": "Si bemol"
+        },
+        {
+          "id": "C",
+          "text": "Si"
+        },
+        {
+          "id": "D",
+          "text": "Re bemol"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Notas enarmonicas tem o mesmo som com grafias diferentes."
+    },
+    {
+      "id": "accidentals_034",
+      "prompt": "Qual e a nota enarmonica de Si bemol?",
+      "supportingText": "",
+      "difficulty": "INTERMEDIATE",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Enarmonia"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si"
+        },
+        {
+          "id": "B",
+          "text": "La sustenido"
+        },
+        {
+          "id": "C",
+          "text": "Si sustenido"
+        },
+        {
+          "id": "D",
+          "text": "Si"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A enarmonia tambem pode aparecer entre notas com bemol e sustenido."
+    },
+    {
+      "id": "accidentals_035",
+      "prompt": "Se a nota Si sustenido recebe um bequadro, em qual nota ela se transforma?",
+      "supportingText": "",
+      "difficulty": "ADVANCED",
+      "contentType": "THEORY_CONCEPT",
+      "tonality": "",
+      "chordCategory": "",
+      "studyGroups": [
+        "Leitura musical",
+        "Fundamentos"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Si bemol"
+        },
+        {
+          "id": "B",
+          "text": "Do"
+        },
+        {
+          "id": "C",
+          "text": "Si"
+        },
+        {
+          "id": "D",
+          "text": "Do"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "O bequadro anula a alteracao anterior e devolve a nota ao estado natural."
+    }
+  ]
 }
